@@ -1,9 +1,10 @@
 # ZX81-AllROMs
 
-Lets assume you are Sinclair retro computer fan. As such, you have not only ZX Spectrum computer but also its predecessor ZX-81 which has very limited capabilities (1KB of RAM, no color, no sound) but also has its place if computer history. 
+## Story
+Let's assume you are Sinclair retro computers fan. As such, you probably have not only ZX Spectrum 48K computer but also its predecessor ZX-81 - which had very limited capabilities (1KB of RAM, no color, no sound) but also has its place if computer history. As it's hopefully working, it would be nice - from time to time - to run a program. If you are hardcore user you would probably load it from original tape assuming you have many of them. A bit lighter solution would be to use modern tape replacement like [Maxduino](). On the other hand, if you do "more seriouse stuff" on the machine you probably already have most convenient SD card solution like [ZXpand]() (storage, sound, joystick). However, the simplest solution would be to have a kind of cartridge that have, lets say 100 of best programs and games you may run in no time. As a matter of fact there is a cartridge solution Timex 1510 (for US Timex 1000 machine) however there only four cartridges released that you do not have.
 
-As it is working it would be nice to run a program from time to time. But how get it on the machine. If you are hardcore fan you would probably load it from tape assuming you have them). As a bit lighter solution would be to use modern tape replacement like maxduino. On the other hand if you do programming on the machine you proobaly have most convieniet SD card solution like ZXpand (storage, sound, joystick). However the best solution would be to have a kind of cartridge that have like 100 best programs and games you may run in no time. There is a cartridge solution for Timex 1000 however commercially failure. 
+The goal of this project is to build a solution/device that can be easily connected to any ZX-81, has a 16KB RAM pack in case you don't have one or dont want and allowed to load instatly one of 100 best games for it. I have found similar device on eBay but it has certain disadvantages: it is bigger then needed, utilize Z80 PIO chip and SPI EEPROMs, is limited to 16 games and what is most important it is not open sourced. So I have decided to build my own solution and share with you.
 
-The goal of this project is to build a solution that can be easily connected to any ZX-81, has a RAM pack in case you don't have and allowed to load instatly one of 100 best games for it.
+## Solution
 
-
+Here it is.
