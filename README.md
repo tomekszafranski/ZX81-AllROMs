@@ -9,7 +9,7 @@ The goal of this project is to build a device that can be easily connected to an
 
 ## Solution
 
-Here it is.
+Here it is. Here it is. Here it is.
 
 Have fun!
 
