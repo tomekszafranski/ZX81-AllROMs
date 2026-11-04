@@ -7,10 +7,11 @@ If you are a real fan you would probably load it from original tape (assuming yo
 
 The goal of this project is to build a device that can be easily connected to any ZX-81, has a 16KB RAM pack (in case you don't have one or don't want to connect another extension) and allows to load instantly one of 100 best program/games. I have found similar device on eBay but it has certain disadvantages: it is bigger then needed, utilize SPI EEPROMs which requires Z80 PIO chip, is limited to 16 games and what is most important - it is not open sourced. So I have decided to build my own solution and share it with you.
 
-To build such a device couple of problems have to be solved:
-* What kind of memory chip to use, how many games will fit and how to access the huge ROM memory in tiny little address space of ZX-81?
-* How to load and run a program stored in ROM?
-* How to make it autorun?
+To build such a device couple of things have to be designed/problems have to be solved:
+* What kind of memory chip to use, how many games will fit and how to access the huge ROM memory in tiny little address space of ZX-81? Also we need a list of programs and the most important our control code.
+* How to load and run a program into RAM and run it? 
+* How to make control code to autorun?
+* Don't forget about external 16KB RAM...
 * And last but not least - how to make it as small and compact as possible?
 
 So let's start!
