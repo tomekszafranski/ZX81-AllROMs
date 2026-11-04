@@ -10,16 +10,10 @@ The goal of this project is to build a device that can be easily connected to an
 ## Solution
 
 To build such a device couple of problems have to be solved:
-
 * What kind of memory chip to use, how many games will fit and how to access the huge ROM memory in tiny little address space of ZX-81?
-  
 * How to load and run a program stored in ROM?
-
 * How to make it autorun?
-
 * And last but not least - how to make it as small and compact as possible?
-
-
 
 
 Here it is. Here it is. Here it is.
