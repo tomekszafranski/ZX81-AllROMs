@@ -20,7 +20,7 @@ So let's start!
 
 There are two options for DIP memory chips: 
 * UV EPROMs 27C800 and 27C160 which have huge capacity - 1 or 2 MB (assuming average program is 10KB - 100-200 of them will fit). the problem is they are 42-pins ICs with require special socket and special programming adapter
-* Flash EEPROMs 39SFS010/020/040 with smaller 128/256/512 KB capacity (approx. 10-50 programs) but 32-pin package easily programmable.
+* Flash EEPROMs 39SFS010/020/040 with smaller 128/256/512 KB capacity (approx. 10-50 programs) but 32-pin package and easily programmable.
 
 
 Here it is. Here it is. Here it is.
