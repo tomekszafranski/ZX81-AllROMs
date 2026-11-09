@@ -8,12 +8,12 @@ If you are a real fan you would probably load it from original tape (assuming yo
 The goal of this project was to build a device that can be easily connected to any ZX81 / Timex 1000, has a 16KB RAM pack (in case you don't have one or don't want to connect another extension) and allows to load instantly one of 100 best program/games. I have found similar device on eBay but it has certain disadvantages: it's much bigger in size then needed, utilize SPI EEPROMs which requires Z80 PIO chip and also load slowly, is limited to 16 games and what is most important - it is not open sourced. So I have decided to build my own solution and share it with you.
 
 To build such a device couple of things have to be designed/problems have to be solved:
-* memory chip to use, that will fit many games
-* access the huge ROM memory in tiny address space
-* load and run a program into RAM and run it
-* make control code to autorun after reset
-* add external 16KB RAM...
-* make it as small and compact as possible
+* EPROM chip to use, that will fit many games
+* access the huge EPROM memory in tiny address space
+* load a program into RAM and run it
+* make control code that autorun after reset
+* has external 16KB RAM
+* it as small and compact as possible
 
 So let's start!
 
