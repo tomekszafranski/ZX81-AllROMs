@@ -7,7 +7,7 @@ If you are a real fan you would probably load it from original tape (assuming yo
 
 The goal of this project was to build a device that can be easily connected to any ZX81, has a 16KB RAM pack (in case you don't have one or can't connect another extension) and allows to load instantly one of approx. 100 program/games. I have found similar device on eBay but it has certain disadvantages: it's much bigger in size then needed, utilize SPI EEPROMs which require Z80 PIO chip and load slowly, is limited to 16 games and what's most important - it is not open sourced. So I have decided to build my own solution and share it with you.
 
-To build such a device couple of things have to be designed/problems have to be solved:
+To build such a device couple of things have to be designed/problems have to be solved: 
 * EPROM chip big enough to fit many games
 * access "huge" EPROM memory in tiny address space
 * load a program into RAM and run it
@@ -15,14 +15,25 @@ To build such a device couple of things have to be designed/problems have to be 
 * has external 16KB RAM
 * it as small and compact as possible
 
-## Storing programs and other stuff
+## Design
+
+### Storing things
 
 There are two options for DIP memory chips: 
 * UV EPROMs 27C800 and 27C160 which have huge capacity - 1 or 2 MB (assuming average program is 10KB - 100-200 of them will fit). the problem is they are 42-pins ICs with require special socket and special programming adapter
 * Flash EEPROMs 39SFS010/020/040 with smaller 128/256/512 KB capacity (approx. 10-50 programs) but 32-pin package and easily programmable.
 
+### Autorunning
 
-Here it is. Here it is. Here it is.
+Here it is.
+
+### Runing P files
+
+Here it is.
+
+## Remarks
+
+Here it is.
 
 Have fun!
 
