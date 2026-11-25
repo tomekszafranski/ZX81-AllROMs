@@ -29,7 +29,7 @@ You could always run the code on your custom ROM using RAND USR 8192 but it migh
 
 ### Runing P-files
 
-If you started your code using modified ROM or method similar to original cartridges you have at least some initialization to do before you could run loaded program. However, if you let your machine initialize itself as it normally does all is needed is to mimic the behavior of LOAD "". You can see in emulator that newer games usually starts automatically but older/smaller games sometimes do not. If you encounter such program you have to identify what is needed - simple RUN (usually the case when the program was saved from command line) or RUN line_number (the case when the program has SAVE line and should be run line with RAND USE addr). You can supply this number when building your ROM.
+If you started your code using modified ROM or method similar to original cartridges you have at least some initialization to do before you could run program copied from ROM. However, if you let your machine initialize itself as it normally does all you need is to mimic the behavior of LOAD "". You can see in emulator that newer games usually starts automatically but older/smaller games sometimes do not. If you encounter such program you have to identify what is needed - simple RUN (usually the case when the program was saved from command line) or RUN line_number (the case when the program has SAVE line and should be run line with RAND USE addr). You can supply this number when building your ROM.
 
 ## Remarks
 
