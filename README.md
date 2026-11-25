@@ -25,11 +25,11 @@ There are two options for DIP memory chips:
 
 ### Autorunning
 
-Here it is.
+You could always run the code using RAND USR 8192 but it might start itself as well. First solution described originally by Wilf Riker involves modifying original ZX81 ROM so that code at 2000h (cartridge) when detected can be run automatically. Even if you don't feel like modifying ROM you could also use similar methods, used by original TIMEX 1510 cartridges. The complication in both cases is the fact that control is passed to cartridge almost immediately after boot so all system setup is left to you. It seems that much cleaner way would be to let the system boot up and initialize on its own and take control when it is done (or almost done - instead of running Basic execute you own code). According to shared knowledge this place would be at the end of initialize routine 0413h or 0416h. To get it done you need to take over control when processor wants to read this location and supply your own JP 2000h command. It can be done in hardware using decoders/compactors or in software which is chosen method. GAL is set up to detect call to this address - disables original ROM and activates custom ROM that supplies needed bytes. Its a bit complicated because I didn't have enough GAL input to do full decoding - but you get the point.
 
-### Runing P files
+### Runing P-files
 
-Here it is.
+If you started your program using modified ROM or methods similar to original cartridges you have at least some initialization to do before you could run the program. However, if you let it initialize itself as it would normally do all is left is to mimic the behavior of LOAD "". You can see in emulator that newer games usually starts automatically but older/smaller games sometimes do not. If you encounter such program you have to identify what is needed - simple RUN (usually the case when the program was saved from command line) or RUN line_number (the case when the program has SAVE line and should be run line with RAND USE addr). You can supply this number when building your ROM.
 
 ## Remarks
 
