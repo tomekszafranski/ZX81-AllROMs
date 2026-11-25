@@ -33,7 +33,7 @@ If you started your code using modified ROM or method similar to original cartri
 
 ## Remarks
 
-Here it is.
+For all of this to make sense you need 16KB of RAM. If not detected will stop.
 
 Have fun!
 
