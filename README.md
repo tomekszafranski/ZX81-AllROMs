@@ -14,8 +14,8 @@ To build such a device couple of things have to be designed/problems have to be 
 * access "huge" EPROM memory in tiny address space
 * load a program into RAM and run it
 * prepare menu program that autoruns after reset
-* has external 16KB RAM
-* it as small and compact as possible
+* add external 16KB RAM
+* make it as small and compact as possible (less ICs in general).
 
 ## Design
 
