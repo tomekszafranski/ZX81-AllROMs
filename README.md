@@ -7,7 +7,7 @@ If you are a real fan you would probably load it from original tape (assuming yo
 
 The goal of this project was to build a device that can be easily connected to any ZX81, has a 16KB RAM (in case you don't have one or can't connect another extension) and allows to load instantly one of approx. 100 program/games. 
 
-I have found similar device on eBay but it has certain disadvantages: it's much bigger in size then needed, utilizes SPI EEPROMs which require Z80 PIO chip and loads slowly, is limited to 16 games and what's most important - it is not open sourced. So I have decided to build my own and share it with you.
+I have found similar device on eBay but it had certain disadvantages: it's much bigger in size then needed, utilizes SPI EEPROMs which require Z80 PIO chip and loads slowly, is limited to 16 games and what's most important - it is not open sourced. So I have decided to build my own and share it with you.
 
 To build such a device couple of things have to be designed/problems have to be solved: 
 * EPROM chip big enough to fit many games
