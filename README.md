@@ -33,7 +33,7 @@ You could always run the code from your attached ROM using RAND USR 8192 but it 
 
 It seems, that more elegant and non-invasive way would be to let the system initialize on its own and take control when it is done (or almost done - instead of running Basic, jump to your own code). INITIALISATION routine that is run after RAM-CHECK is located at 03E5h-0418h (see [ZX81 ROM Disassembly](https://k1.spdns.de/Vintage/Sinclair/80/Sinclair%20ZX81/ROMs/zx81%20version%202%20%27improved%27%20rom%20disassembly%20%28Logan%2C%20O%27Hara%29.html) for details). To get it done, we need to take over control when processor wants to read selected location in above area and supply JP 2000h command. Detection can be done in hardware using decoders/comparators or in software using GAL. GAL is set up to detect memory read for selected address in initialization area, disables original ROM, activates custom ROM that supplies needed (changed) bytes.
 
-It's a bit more complicated because GAL didn't have enough available inputs to do full decoding.
+Decoding delivered by GAL is not full - only upper 12 bits of address are checked, so we have to supply 16 bytes. The best would be the end of initialization - 041xh however, this area includes CALL CLEAR and CALL CURSOR-IN that depends on ROM version and are called from other places as well, so to make it crash-proof we supply 16 bytes within 040xh area with last instruction changed to JP 2000h (see begining of assembler code for details).
 
 ### Runing P-files
 
