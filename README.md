@@ -9,17 +9,11 @@ The goal of this project was to build a device that can be easily connected to a
 
 I have found similar device on eBay but it has certain disadvantages: it's much bigger in size then needed, utilizes SPI EEPROMs which require Z80 PIO chip and loads slowly, is limited to 16 games and what's most important - it is not open sourced. So I have decided to build my own and share it with you.
 
-To build such a device couple of things have to be designed/problems have to be solved: 
-* EPROM chip big enough to fit many games
-* access "huge" EPROM memory in tiny address space
-* load a program into RAM and run it
-* prepare menu program that autoruns after reset
-* add external 16KB RAM
-* make it as small and compact as possible (less ICs in general).
-
 _Attention: I admit I had challenges in this project that I could not resolve for some time due to limited resources and - unfortunately - errors, misunderstandings and lack of knowledge in certain github repositories. AI was mostly hallucinating and couldn't really help either due to limited knowledge available on a subject. That is why I've decided to describe/discuss design and existing solutions in more details._
 
 ## Design
+
+To build such a device couple of things have to be designed/problems have to be solved. First we have to have EPROM chip(s) that we will hold our programs in form of available P-files. It should be big enough to have approx. 100 of them. Because ZX81 address space is very small we need means to access that "huge" ROM in this tiny space. As there would be many programs, we need selection mechanism (couple of pages menu) that will allow to choose favorite one. We need another ROM to store this control code that after selecting program will copy it from ROM to RAM and start it. It would be nice if menu program should automatically autorun after powerup. Loading program should be quick and as Stave Wozniak liked it - as few chips as possible :-) Do not forget about 16KB of RAM.
 
 ### Storing things
 
