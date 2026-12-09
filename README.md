@@ -17,7 +17,7 @@ To build such a device couple of things have to be designed/problems have to be 
 * add external 16KB RAM
 * make it as small and compact as possible (less ICs in general).
 
-_Attention: I admit I had challenges in this project that I could not resolve for some time due to limited resources and - unfortunately - errors, misunderstandings and lack of knowledge in certain github repositories. AI was also hallucinating and couldn't really help either due to limited knowledge. That is why I've decided to describe/discuss design and existing solutions in more details._
+_Attention: I admit I had challenges in this project that I could not resolve for some time due to limited resources and - unfortunately - errors, misunderstandings and lack of knowledge in certain github repositories. AI was mostly hallucinating and couldn't really help either due to limited knowledge. That is why I've decided to describe/discuss design and existing solutions in more details._
 
 ## Design
 
