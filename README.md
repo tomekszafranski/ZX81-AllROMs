@@ -17,7 +17,7 @@ To build such a device couple of things have to be designed/problems have to be 
 * add external 16KB RAM
 * make it as small and compact as possible (less ICs in general).
 
-Attention: I admit I had challenges in this project that I could not resolve for some time due to limited resources and - unfortunately - errors, misunderstandings and lack of knowledge in certain github repositories. AI couldn't help either due to limited knowledge. That is why I've decided to describe/discuss design in more details.
+_Attention: I admit I had challenges in this project that I could not resolve for some time due to limited resources and - unfortunately - errors, misunderstandings and lack of knowledge in certain github repositories. AI couldn't help either due to limited knowledge. That is why I've decided to describe/discuss design in more details._
 
 ## Design
 
@@ -37,7 +37,9 @@ Decoding done by GAL in this case is not full (not enough inputs) - only upper 1
 
 ### Loading and runing P-files
 
-ZX81 programs and games come in a form of P-file which is really a dump of computer memory, including most of system variables, Basic program and screen content. To run it we should load it into memory, staring from place that it was dumped from which is 4009h. The existing benchmark here would be codes of cartridge games released for original TIMEX 1510 cartridges (see details of p2TS1510 utility in [zx-81 utils project](https://github.com/ryangray/zx81-utils#p2ts1510)). But one should have in mind two things: first that cartridges where run immediately after boot so most of startup code does is initialization which in our case is done, secondly we will load p-file which will overwrite most of the memory - the only area that survives is 9 bytes of system variables (4000h-4008h) and this is the only thing that needs to be setup.
+ZX81 programs and games come in a form of P-file which is really a dump of computer memory, including most of system variables, Basic program and screen content. To run it we should load it into memory, staring from place that it was dumped from which is 4009h. One might think of using codes of cartridge games released for original TIMEX 1510 cartridge player (see details of p2TS1510 utility in [zx-81 utils project](https://github.com/ryangray/zx81-utils#p2ts1510)). However we should have in mind two things: first, that cartridges were run (on Timex 1500) immediately after boot so most of startup code is initialization which in our case is already done, secondly, we will load p-file which overwrites most of the memory - the only area that survives this process is first 9 bytes of system variables (4000h-4008h) and this is the only thing that really needs to be set up.
+
+Most of modern games will autorun - they have embedded address of next line to be executed in NXTLIN system variable (40xxh). But some, especially older Basic programs will not run automatically and needs to be run manually by RUN line_number. In such cases identified line number should be turned into address by LINE-ADDR routine and put into NXTLIN. 
 
 ## Remarks
 
