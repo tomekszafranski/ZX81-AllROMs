@@ -35,7 +35,7 @@ It seems, that more elegant and non-invasive way would be to let the system init
 
 Decoding done by GAL in this case is not full (not enough inputs) - only upper 12 bits of address are checked, so we have to supply more bytes. The best hook-up would be the end of initialization routine - 041xh, however this area includes CALL CLEAR and CALL CURSOR-IN that depend on ROM version and are called from other places as well, so to make it version-and-crash-proof we supply 16 bytes within 040xh area with last instruction being changed to JP 2000h (see beginning of included assembler code for details).
 
-### Runing P-files
+### Loading and runing P-files
 
 ZX81 program and games comes in a form of P-file which is really dump of computer memory, including most of system variables, Basic program and screen content. To run it we should load it into memory staring from place that it was dumped from which is 4009h. The existing benchmark here would be codes of cartridge games released for original TIMEX 1510 cartridges (see details of p2TS1510 utility in [zx-81 utils project](https://github.com/ryangray/zx81-utils#p2ts1510)). But one should have in mind two things: first that cartridges where run immediately after boot so most of startup code does is initialization which in our case is done, secondly we will load p-file which will overwrite most of the memory - the only area that survives is 9 bytes of system variables (4000h-4008h) and this is the only thing that needs to be setup.
 
