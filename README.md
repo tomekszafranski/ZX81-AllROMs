@@ -37,11 +37,13 @@ Decoding done by GAL in this case is not full (not enough inputs) - only upper 1
 
 ### Runing P-files
 
-If you started your code using modified ROM or method similar to original cartridges you have at least some initialization to do before you could run program copied from ROM. However, if you let your machine initialize itself as it normally does all you need is to mimic the behavior of LOAD "" to run it. You can see in emulator (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)) that newer games usually starts automatically but older/smaller games sometimes do not. If you encounter such program you have to identify what is needed - simple RUN (the case when the program was saved from command line) or RUN line_number (the case when the program has SAVE line and should be run line with RAND USER addr). You can supply this number when building your ROM it will be used if program does not have autostart enabled.
-Even if you don't feel like modifying ROM you could use similar method, used by original TIMEX 1510 cartridges (see details of p2TS1510 utility in [zx-81 utils project](https://github.com/ryangray/zx81-utils#p2ts1510)). The complication in both cases is the fact that control is passed to cartridge almost immediately after boot so system setup (of not easily defined scope) is left to you. 
+ZX81 program and games comes in a form of P-file which is really dump of computer memory, including most of system variables, Basic program and screen content. To run it we should load it into memory staring from place that it was dumped from which is 4009h. The existing benchmark here would be codes of cartridge games released for original TIMEX 1510 cartridges (see details of p2TS1510 utility in [zx-81 utils project](https://github.com/ryangray/zx81-utils#p2ts1510)). But one should have in mind two things: first that cartridges where run immediately after boot so most of startup code does is initialization which in our case is done, secondly we will load p-file which will overwrite most of the memory - the only area that survives is 9 bytes of system variables (4000h-4008h) and this is the only thing that needs to be setup.
+
 ## Remarks
 
 For all of this to make sense you need 16KB of RAM. If not detected will stop.
+
+(e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/))
 
 Have fun!
 
