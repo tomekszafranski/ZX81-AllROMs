@@ -35,6 +35,10 @@ ZX81 programs and games come in a form of P-files which are really dumps of memo
 
 Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - they have embedded address of next line to be executed in NXTLIN system variable (4029h). But some, especially older Basic programs will not start automatically and needs to be started manually by issuing _RUN_ or _RUN line_number_ (one reason for this being the fact that SAVE was often a part of the code and should be omitted in normal run). In such cases, identified _line_number_ might be turned into address using LINE-ADDR routine and put into NXTLIN variable before transitioning to BASIC. This will spare us manually starting or even worse modifying P-file. 
 
+### WRX32 (FOR VERSION 5 OF PCB)
+
+Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. On of the solutions is WRX (Will Rigter) which 
+
 ## Remarks
 
 For all of this to make sense you need 16KB of RAM. If not detected will stop.
