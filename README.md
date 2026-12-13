@@ -45,6 +45,8 @@ For all of this to make sense you need 16KB of RAM. If not detected will stop.
 
 (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/))
 
+ZX81 keyboard adventures
+
 Have fun!
 
 Tomek
