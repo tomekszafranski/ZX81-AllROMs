@@ -34,8 +34,14 @@ Memory map is as follows:
 
 Program directory consists of 28-bytes entries that describe compiled programs. Max number of programs is 144 (9 manu pages x 16 programs)
 | **Bytes** | **Content** |
-| :--- | :--- |
-| 0    | '#' marks valid directory entry |
+| :---  | :--- |
+| 0     | '#' marks valid directory entry |
+| 1-18  | Program name filled with spaces |
+| 19-20 | Number of bank where program starts. Program start is aligned to full KB |
+| 21    | Program size in KB |
+| 22-23 | Program size in bytes |
+| 24-25 | Autostart line number |
+| 26-27 | not used (FFh) |
 
 
 ### Autorunning custom ROM
