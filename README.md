@@ -34,12 +34,12 @@ Memory map looks as follows:
 
 ### Program directory
 
-Program directory consists of 28-bytes entries that describe programs included into compilation. Maximum number of programs is 144 (9 menu pages x 16 programs). Directory is built automatically by python tool described later. Anatomy of the entry is shown below.
+Program directory consists of 28-bytes entries that describe programs included into compilation. Maximum number of programs is 144 (9 menu pages x 16 programs). Program start is aligned to full KB. Directory is built automatically by python tool described later. Anatomy of the entry is shown below.
 | **Byte number** | **Meaning** |
 | :---  | :--- |
 | 0     | '#' marks valid directory entry |
 | 1-18  | Program name filled with spaces (ASCII) |
-| 19-20 | Number of bank where program starts. Program start is aligned to full KB |
+| 19-20 | Number of bank where program starts |
 | 21    | Program size in KB |
 | 22-23 | Program size in bytes |
 | 24-25 | Autostart line number or zero |
