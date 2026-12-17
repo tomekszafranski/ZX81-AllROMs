@@ -70,15 +70,23 @@ Preparing ROM content requires merging code and all programs into one file with 
 
 ``python buildallroms.py listfile romsize``
 
-_listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should corespond to filenames without extension, If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma. _romsize_ is EPROM size in KB.
+_listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should corespond to filenames without extension, If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma. 
+
+_romsize_ is EPROM size in KB.
 
 Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates _allroms.bin_ file for EPROM.
 
+## Asembly
+
+KiCad PCB design is show below. Before you make it run you have to program your EPROM and GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL programming, you have to compile *.PLD file you need WINCUPL tool (yes, this is particularly disturbing old tool).
+
 ## Remarks
 
-* In case you do not install RAM. For all of this to make sense you need 16KB of RAM. 
+* Program requires minimum 16KB of RAM, but since we have RAM on board I skipped this check.
 
-* If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
+* If you have any problem running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line should be started from or which features (32KB RAM, WRX) are required.
+
+* Similarly to AUTOBASIC code by Will Rigter I've also added checking Shift key. If pressed during startup or reset skips menu and goes to Basic. 
 
 * Additional testing by Miroslav Cina. Thank you!
 
