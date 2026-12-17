@@ -24,7 +24,7 @@ Following DIP EPROM chips can be used for this project:
 * 32-pin Flash memory 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
 * 42-pin UV EPROMs 27C800/27C160 which has bigger capacity - 1/2 MB, the problem is they are 42-pins ICs with require special socket and special programming adapter LINK
 
-We use custom ROM address space 2000h-3000h. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism. 574 register stores 8-bit bank number that selects one of 256 4KB banks. 574 register has ori-states output that allows to switch off banking (outputs are pulled down so not outputting means bank 0). Bank 0 contain code and banks 1-255 contains data, where bank 1 is special one as its contains program directory.
+We use 8KB custom ROM address space 2000h-2FFFh. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism (EPROM A0..A11 are connected to address bus, A12..A19 comes from bank register). 574 register stores 8-bit bank number that selects one of 256 4KB banks. 574 register has ori-states output that allows to switch off banking (outputs are pulled down so not outputting means bank 0). Bank 0 contain code and banks 1-255 contains data, where bank 1 is special one as its contains program directory. Maximum capacity is 1MB so 27C160 is de facto accessible as two independent 1MB parts selected by jumper.
 
 Memory map is as follows:
 2000h-27FFh 4KB codę space - Decoding logic does not enable banking mechanism in this area so this responds to first 4KB of EPROM. As a matter of fact as the code uses 1KB only area that responds is 2400-27FFh Remaing 3KB of this area are not decoded nor used and can be used by others modules 
@@ -44,9 +44,18 @@ ZX81 programs and games come in a form of P-files which are really dumps of memo
 
 Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - they have embedded address of next line to be executed in NXTLIN system variable (4029h). But some, especially older Basic programs will not start automatically and needs to be started manually by issuing _RUN_ or _RUN line_number_ (one reason for this being the fact that SAVE was often a part of the code and should be omitted in normal run). In such cases, identified _line_number_ should be turned into address using LINE-ADDR routine and put into NXTLIN variable before transitioning to BASIC. This will spare us manually starting or modifying P-file. 
 
-### WRX32 (FOR VERSION 5 OF PCB)
+### 32 KB of RAM and WRX (FOR VERSION 5 OF PCB)
 
 Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. On of the solutions is WRX (Will Rigter) which 
+
+### ROM Builder tool
+Preparing ROM content requires some effort because you have to merge code and program into one EEPROM and also prepare and incorporate program directory. There is a python script for that.
+
+'python buildallroms.py listfile romsize'
+
+Listfile is the file that consists of list of programs to include into compilation. Programs should be in *.P format and all located in PROGRAMS subdirectory. Name on the list should respond to P-file name without extension, IF ';' is first character in line, line is not processed.
+
+Script looks also for 4KB _code.bin_ and creates _allroms.bin_ file for EPROM.
 
 ## Remarks
 
