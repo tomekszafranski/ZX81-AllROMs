@@ -80,6 +80,8 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates _a
 
 KiCad PCB design is show below. Before you make it run you have to program your EPROM and GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL programming, you have to compile *.PLD file you need WINCUPL tool (yes, this is particularly disturbing old tool).
 
+<img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
+
 ## Remarks
 
 * Program requires minimum 16KB of RAM, but since we have RAM on board I skipped this check.
