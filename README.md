@@ -77,9 +77,11 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates re
 
 ## Asembly
 
-KiCad PCB design is show below. Before you make it run you have to program your EPROM and GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program, you have to compile *.PLD file you need WINCUPL tool (yes, this is particularly disturbing old tool).
+KiCad PCB design is show below. 
 
 <img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
+
+Before you can make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program, you have to compile *.PLD file using [WINCUPL](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool).
 
 ## Remarks
 
