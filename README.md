@@ -59,7 +59,7 @@ ZX81 programs and games come in a form of P-files which are really dumps of memo
 
 Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - they have embedded address of next line to be executed in NXTLIN system variable (4029h). But some, especially older Basic programs will not start automatically and needs to be started manually by issuing _RUN_ or _RUN line_number_ (one reason for this being the fact that SAVE was often a part of the code and should be omitted in normal run). In such cases, identified _line_number_ should be turned into address using LINE-ADDR routine and put into NXTLIN variable before transitioning to BASIC. This will spare us manually starting or modifying P-file. 
 
-Program is copied into RAM using LDIR command, that is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 second.
+Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 second.
 
 ### 32 KB of RAM and WRX (FOR VERSION 5 OF PCB)
 
