@@ -32,8 +32,8 @@ Memory map is as follows:
 
 ### Program directory
 
-Program directory consists of 28-bytes entries that describe compiled programs. Max number of programs is 144 (9 manu pages x 16 programs)
-| **Bytes** | **Content** |
+Program directory consists of 28-bytes entries that describe programs included into the compilation. Max number of programs is 144 (9 manu pages x 16 programs). Directory is build by python tool described later.
+| **Byte** | **Content** |
 | :---  | :--- |
 | 0     | '#' marks valid directory entry |
 | 1-18  | Program name filled with spaces |
