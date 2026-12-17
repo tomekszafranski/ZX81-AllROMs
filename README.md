@@ -66,7 +66,7 @@ Programs are copied into RAM using LDIR command, that is executed couple of time
 ...............
 
 ### ROM Builder tool
-Preparing ROM content requires merging code and all programs into one file with dynamically built program directory. There is a python script for that.
+Preparing EPROM content requires merging code and all programs into one file with dynamically built program directory. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
