@@ -49,13 +49,13 @@ Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - 
 Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. On of the solutions is WRX (Will Rigter) which 
 
 ### ROM Builder tool
-Preparing ROM content requires merging code and all program into one EEPROM with dynamically build program directory. There is a python script for that.
+Preparing ROM content requires merging code and all programs into one EPROM with dynamically built program directory. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
-Listfile is the file that consists of list of programs to include into compilation. Programs should be in *.P format and all located in PROGRAMS subdirectory. Name on the list should respond to P-file name without extension, IF ';' is first character in line, line is not processed.
+Listfile is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should respond to filename without extension, If ';' is first character in line, is not processed.
 
-Script looks also for 4KB _code.bin_ and creates _allroms.bin_ file for EPROM.
+Script also looks for 4KB _code.bin_ file and creates _allroms.bin_ file for EPROM.
 
 ## Remarks
 
