@@ -21,7 +21,7 @@ Following EPROM chips in DIP package can be used:
 * 28-pin EEPROM W27C512 - this is only 64KB, but might be good for start/testing as it is commonly available
 * 32-pin EEPROMs W27C010/W27C020/W27E040 - 128/256/512 KB
 * 32-pin Flash memory 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
-* 42-pin UV erasable EPROMs 27C800/27C160 which have bigger capacity - 1/2 MB, the problem is they are 42-pins ICs with require special socket and special programming adapter LINK
+* 42-pin UV EPROMs 27C800/27C160 which have bigger capacity - 1/2 MB, these are 42-pin ICs that require special [programming adapter]()
 
 We use 8KB custom ROM address space 2000h-2FFFh. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism (EPROM A0..A11 are connected to address bus, A12..A19 comes from bank register). 574 register stores 8-bit bank number that selects one of 256 4KB banks. 574 register has ori-states output that allows to switch off banking (outputs are pulled down so not outputting means bank 0). Bank 0 contain code and banks 1-255 contains data, where bank 1 is special one as its contains program directory. Maximum capacity is 1MB so 27C160 is de facto accessible as two independent 1MB parts selected by jumper.
 
