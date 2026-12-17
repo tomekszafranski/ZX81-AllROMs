@@ -9,7 +9,7 @@ If you are a real fan, you would probably load it from original tape (assuming y
 
 The goal of this project was to build a device that could be easily connected to any ZX81, has a RAM extension (in case you don't have one or can't connect another module) and allows to instantly load one of your favorite programs. 
 
-_Note: I admit I had challenges with this project that I could not resolve for some time due to limited resources and - unfortunately - errors and/or lack of knowledge in certain github repositories (projects that have not been ever built or code that has not been tested). AI was mostly hallucinating and couldn't really help either due to limited knowledge available on a subject. That is why I've decided to describe/discuss design and possible solutions in more details._
+_Note: I admit I had challenges with this project that I could not resolve for some time due to limited resources on a subject - unfortunately - errors and/or lack of knowledge in certain github repositories (projects that have not been ever built or code that has not been tested). AI was mostly hallucinating and couldn't really help either due same reasons. That is why I've decided to describe/discuss design and possible solutions in more details._
 
 ## Design
 
