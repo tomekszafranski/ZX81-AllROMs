@@ -38,7 +38,7 @@ Program directory consists of 28-bytes entries that describe programs included i
 | **Byte number** | **Meaning** |
 | :---  | :--- |
 | 0     | '#' marks valid directory entry |
-| 1-18  | Program name filled with spaces |
+| 1-18  | Program name filled with spaces (ASCII) |
 | 19-20 | Number of bank where program starts. Program start is aligned to full KB |
 | 21    | Program size in KB |
 | 22-23 | Program size in bytes |
