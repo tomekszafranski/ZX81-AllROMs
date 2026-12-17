@@ -30,6 +30,13 @@ Memory map is as follows:
 2000h-27FFh 4KB codę space - Decoding logic does not enable banking mechanism in this area so this responds to first 4KB of EPROM. As a matter of fact as the code uses 1KB only area that responds is 2400-27FFh Remaing 3KB of this area are not decoded nor used and can be used by others modules 
 2800h-2FFFh 4KB data space - Maps to selected EPROM bank
 
+### Program directory
+
+Program directory consists of 28-bytes entries that describe compiled programs. Max number of programs is 144 (9 manu pages x 16 programs)
+|Bytes  |Content |
+|0.     |'#' that marks valid entry|
+
+
 ### Autorunning custom ROM
 
 You could run code from attached ROM using RAND USR 8192 but it might start itself as well. Most widely known solution is the one proposed by Wilf Rigter that involves modifying original ZX81 ROM, so that (if shift key is not pressed) custom code at 2000h is run automatically on boot (study [original article](https://quix.us/timex/rigter/AutoBasic.html) and then have a look at _zx81_modified.asm_ (ROM code) in [ZX81 External EEPROM Builder](https://github.com/general-ackbar/ZX81-external-eprom-builder) repository). It replaces RAM check routine to add code to check the key and act accordingly and to distinguish between RESET and NEW (no autorun in this case). Downside of the this solution it the fact you have to modify your ROM. On the other hand, as far as autorun feature is concern, the code doesn't do much except of executing the initialization that had to be skipped in first place due to squeezing additional code. 
@@ -53,7 +60,7 @@ Preparing ROM content requires merging code and all programs into one EPROM with
 
 ``python buildallroms.py listfile romsize``
 
-Listfile is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should respond to filename without extension, If ';' is first character in line, is not processed.
+listfile is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should respond to filename without extension, If ';' is first character in line, is not processed.
 
 Script also looks for 4KB _code.bin_ file and creates _allroms.bin_ file for EPROM.
 
