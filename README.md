@@ -78,7 +78,7 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates _a
 
 * In case you do not install RAM. For all of this to make sense you need 16KB of RAM. 
 
-*( If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
+* If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
 
 * Beta testing was done by Miroslav Cina. Thank you!
 
