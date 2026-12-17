@@ -80,7 +80,7 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates _a
 
 * If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
 
-* Beta testing was done by Miroslav Cina. Thank you!
+* Additional testing by Miroslav Cina. Thank you!
 
 Have fun!
 
