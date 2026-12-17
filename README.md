@@ -40,9 +40,8 @@ Program directory consists of 28-bytes entries that describe programs included i
 | 19-20 | Number of bank where program starts. Program start is aligned to full KB |
 | 21    | Program size in KB |
 | 22-23 | Program size in bytes |
-| 24-25 | Autostart line number |
+| 24-25 | Autostart line number or zero |
 | 26-27 | not used (FFh) |
-
 
 ### Autorunning custom ROM
 
@@ -58,6 +57,8 @@ ZX81 programs and games come in a form of P-files which are really dumps of memo
 
 Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - they have embedded address of next line to be executed in NXTLIN system variable (4029h). But some, especially older Basic programs will not start automatically and needs to be started manually by issuing _RUN_ or _RUN line_number_ (one reason for this being the fact that SAVE was often a part of the code and should be omitted in normal run). In such cases, identified _line_number_ should be turned into address using LINE-ADDR routine and put into NXTLIN variable before transitioning to BASIC. This will spare us manually starting or modifying P-file. 
 
+Programs are copied into RAM using LDIR command, that is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 second.
+
 ### 32 KB of RAM and WRX (FOR VERSION 5 OF PCB)
 
 Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. On of the solutions is WRX (Will Rigter) which 
@@ -67,15 +68,15 @@ Preparing ROM content requires merging code and all programs into one EPROM with
 
 ``python buildallroms.py listfile romsize``
 
-listfile is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should respond to filename without extension, If ';' is first character in line, is not processed.
+listfile is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should respond to filename without extension, If ';' is first character in line, is not processed. To add autostart line number, add it after program name after comma.
 
-Script also looks for 4KB _code.bin_ file and creates _allroms.bin_ file for EPROM.
+Script looks for 4KB _code.bin_ file and creates _allroms.bin_ file for EPROM.
 
 ## Remarks
 
-For all of this to make sense you need 16KB of RAM. If not detected will stop.
+In case you do not install RAM. For all of this to make sense you need 16KB of RAM. 
 
-(e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/))
+If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
 
 ZX81 keyboard adventures
 
