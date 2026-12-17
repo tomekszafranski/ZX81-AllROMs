@@ -20,7 +20,7 @@ Generally speaking, to build such a dream device, couple of things have to be de
 Following EPROM chips in DIP package can be used:
 * 28-pin EEPROM W27C512 - this is only 64KB, but might be good for start or testing as it is commonly available
 * 32-pin EEPROMs W27C010/W27C020/W27E040 - 128/256/512 KB
-* 32-pin FLASH memory 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
+* 32-pin FLASH 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
 * 42-pin UV EPROMs 27C800/27C160 which have bigger capacity - 1/2 MB, these are 42-pin ICs that require special [programming adapter](https://ccomodore64.blogspot.com/2020/06/programowanie-pamieci-m27c800-i.html)
 
 We use 8KB custom ROM address space 2000h-2FFFh. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism - EPROM A0...A11 are connected to address bus and A12...A19 comes from bank register. 74LS574 register stores 8-bit bank number that selects one of 256 4KB banks. This register has tri-states outputs that allows to switch off banking (outputs are pulled down so output disable means in fact bank 0). Bank 0 contains code and banks 1-255 contain data, bank 1 is special one as it contains program directory. Maximum capacity is 1MB so 27C160 is accessible as two independent 1MB parts selected by jumper.
