@@ -87,7 +87,9 @@ KiCad PCB design is show below. Before you make it run you have to program your 
 
 * If you have any problem running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line potentially should be started from or which features (32KB RAM, WRX) are required.
 
-* As a tribute to Will Rigter and his AUTOBASIC code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic run. 
+* As a tribute to Will Rigter and his AUTOBASIC code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic run.
+
+* Compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm/releases)
 
 * Additional testing by Miroslav Cina. Thank you!
 
