@@ -73,7 +73,7 @@ Preparing EPROM content requires merging code and all programs into one file tog
 
 * _romsize_ is EPROM size in KB (used to check if all programs fit)
 
-Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates _allroms.bin_ file for EPROM.
+Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for EPROM.
 
 ## Asembly
 
