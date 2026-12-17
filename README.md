@@ -63,7 +63,7 @@ Programs are copied into RAM using LDIR command, that is executed couple of time
 
 ### 32 KB of RAM and WRX (FOR VERSION 5 OF PCB)
 
-Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. solutions is WRX (Will Rigter) 
+Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. solutions is WRX (Will Rigter) ...............
 
 ### ROM Builder tool
 Preparing ROM content requires merging code and all programs into one file with dynamically built program directory. There is a python script for that.
