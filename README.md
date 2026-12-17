@@ -29,7 +29,7 @@ Memory map looks as follows:
 | **Address range** | **Content** |
 | :--- | :--- |
 | 2000h-2FFFh | Decoding logic disables banking mechanism (register outputs in high impedance state) for this area so this coresponds to first 4KB of EPROM. As a matter of fact, as the code uses less then 1KB, only area that is decoded is 2400-27FFh. Remaining 3KB is not decoded nor used , potentially to be used by others extensions |
-| 3000h-3FFFh | 4KB data space, maps to selected EPROM bank - write to banking register at 7Fh to switch banks |
+| 3000h-3FFFh | 4KB data space, maps to selected EPROM bank (writing to IO port 7Fh switches banks) |
 | 4000h-7FFFh | 16KB of RAM |
 
 ### Program directory
