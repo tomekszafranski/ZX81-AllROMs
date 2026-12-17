@@ -66,19 +66,21 @@ Programs are copied into RAM using LDIR command, that is executed couple of time
 Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. solutions is WRX (Will Rigter) 
 
 ### ROM Builder tool
-Preparing ROM content requires merging code and all programs into one EPROM with dynamically built program directory. There is a python script for that.
+Preparing ROM content requires merging code and all programs into one file with dynamically built program directory. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
-listfile is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should respond to filename without extension, If ';' is first character in line, is not processed. To add autostart line number, add it after program name after comma.
+_listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Name on the list should corespond to filenames without extension, If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma.
 
-Script looks for 4KB _code.bin_ file and creates _allroms.bin_ file for EPROM.
+Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates _allroms.bin_ file for EPROM.
 
 ## Remarks
 
 In case you do not install RAM. For all of this to make sense you need 16KB of RAM. 
 
 If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
+
+Beta testing was done by Miroslav Cina. Thank you!
 
 Have fun!
 
