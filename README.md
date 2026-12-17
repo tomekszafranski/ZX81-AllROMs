@@ -17,7 +17,7 @@ Generally speaking, to build such a dream device, couple of things have to be de
 
 ### Storing things
 
-Following EPROM chips in DIP package can be used:
+Following EPROM chips in DIP package has been tested:
 * 28-pin EEPROM W27C512 - this is only 64KB, but might be good for start or testing as it is commonly available
 * 32-pin EEPROMs W27C010/W27C020/W27E040 - 128/256/512 KB
 * 32-pin FLASH 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
