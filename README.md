@@ -1,10 +1,7 @@
 # ZX81-AllROMs
 
-
 ## THIS REPOSITORY IS BEING CREATED - PLEASE COME BACK IN COUPLE OF DAYS
 ## THANK YOU!
-
-
 
 ## Why?
 Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no color, no sound and poor flat keyboard) but with 1.5 million units sold, also has its place in computer history. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
@@ -21,9 +18,17 @@ Generally speaking, to build such a dream device, couple of things have to be de
 
 ### Storing things
 
-There are two options for DIP memory chips: 
-* UV EPROMs 27C800 and 27C160 which have huge capacity - 1 or 2 MB (assuming average program is 10KB - 100-200 of them will fit). the problem is they are 42-pins ICs with require special socket and special programming adapter
-* Flash EEPROMs 39SFS010/020/040 with smaller 128/256/512 KB capacity (approx. 10-50 programs) but 32-pin package and easily programmable.
+Following DIP EPROM chips can be used for this project:
+* 28-pin EEPROM W27C512 - this is only 64KB, but might be good for start/testing as it is commonly available
+* 32-pin EEPROMs W27C010/W27C020/W27E040 - 128/256/512 KB
+* 32-pin Flash memory 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
+* 42-pin UV EPROMs 27C800/27C160 which has bigger capacity - 1/2 MB, the problem is they are 42-pins ICs with require special socket and special programming adapter LINK
+
+We use custom ROM address space 2000h-3000h. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism. 574 register stores 8-bit bank number that selects one of 256 4KB banks. 574 register has ori-states output that allows to switch off banking (outputs are pulled down so not outputting means bank 0). Bank 0 contain code and banks 1-255 contains data, where bank 1 is special one as its contains program directory.
+
+Memory map is as follows:
+2000h-27FFh 4KB codę space - Decoding logic does not enable banking mechanism in this area so this responds to first 4KB of EPROM. As a matter of fact as the code uses 1KB only area that responds is 2400-27FFh Remaing 3KB of this area are not decoded nor used and can be used by others modules 
+2800h-2FFFh 4KB data space - Maps to selected EPROM bank
 
 ### Autorunning custom ROM
 
