@@ -26,9 +26,9 @@ Following EPROM chips in DIP package can be used:
 We use 8KB custom ROM address space 2000h-2FFFh. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism - EPROM A0...A11 are connected to address bus and A12...A19 comes from bank register. 74LS574 register stores 8-bit bank number that selects one of 256 4KB banks. This register has tri-states outputs that allows to switch off banking (outputs are pulled down so output disable means in fact bank 0). Bank 0 contains code and banks 1-255 contain data, bank 1 is special one as it contains program directory. Maximum capacity is 1MB so 27C160 is accessible as two independent 1MB parts selected by jumper.
 
 Memory map looks as follows:
-| **Address      ** | **Content** |
+| **Address**         | **Content** |
 | :---  | :--- |
-| 2000h-27FFh    | Decoding logic does not enable banking mechanism in this area so this responds to first 4KB of EPROM. As a matter of fact as the code uses 1KB only area that responds is 2400-27FFh Remaing 3KB of this area are not decoded nor used and can be used by others modules |
+| 2000h-27FFh | Decoding logic does not enable banking mechanism in this area so this responds to first 4KB of EPROM. As a matter of fact as the code uses 1KB only area that responds is 2400-27FFh Remaing 3KB of this area are not decoded nor used and can be used by others modules |
 | 2800h-2FFFh | 4KB data space - Maps to selected EPROM bank |
 
 ### Program directory
