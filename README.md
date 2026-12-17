@@ -39,7 +39,7 @@ Program directory consists of 28-bytes entries that describe programs included i
 | :---  | :--- |
 | 0     | '#' marks valid directory entry |
 | 1-18  | Program name filled with spaces (ASCII) |
-| 19-20 | Number of bank where program starts |
+| 19-20 | Number of KB where program starts (its recalculated into 4KB banks) |
 | 21    | Program size in KB |
 | 22-23 | Program size in bytes |
 | 24-25 | Autostart line number or zero |
