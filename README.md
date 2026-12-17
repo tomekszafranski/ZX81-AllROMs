@@ -2,6 +2,8 @@
 
 ## THIS REPOSITORY IS CURRENTLY BEING DEVELOPED - PLEASE COME BACK IN COUPLE OF DAYS... THANK YOU!
 
+## IF YOU ARE STILL HERE, HAVE IN MIND THAT EVERYTHING MAY CHANGE :-)
+
 ## Why?
 Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no color, no sound and poor flat keyboard) but with 1.5 million units sold, also has its place in computer history. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
 
