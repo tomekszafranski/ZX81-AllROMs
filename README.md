@@ -62,7 +62,7 @@ Programs are copied into RAM using LDIR command, that is executed couple of time
 
 ### 32 KB of RAM and WRX (FOR VERSION 5 OF PCB)
 
-Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. On of the solutions is WRX (Will Rigter) which 
+Wise people out there has discovered how to use High Resolution Graphics (HRG) on ZX81. solutions is WRX (Will Rigter) 
 
 ### ROM Builder tool
 Preparing ROM content requires merging code and all programs into one EPROM with dynamically built program directory. There is a python script for that.
@@ -78,8 +78,6 @@ Script looks for 4KB _code.bin_ file and creates _allroms.bin_ file for EPROM.
 In case you do not install RAM. For all of this to make sense you need 16KB of RAM. 
 
 If you have any problem with running required program, try in in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostart, which line should be started or which feature (32KB RAM, WRX) are required.
-
-ZX81 keyboard adventures
 
 Have fun!
 
