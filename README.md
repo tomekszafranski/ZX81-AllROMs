@@ -89,7 +89,7 @@ KiCad PCB design is show below. Before you make it run you have to program your 
 
 * As a tribute to Will Rigter and his AUTOBASIC code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic run.
 
-* Compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm/releases)
+* Compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download [here](https://github.com/EdouardBERGE/rasm/releases)
 
 * Additional testing by Miroslav Cina. Thank you!
 
