@@ -33,8 +33,9 @@ Memory map is as follows:
 ### Program directory
 
 Program directory consists of 28-bytes entries that describe compiled programs. Max number of programs is 144 (9 manu pages x 16 programs)
-|Bytes  |Content |
-|0.     |'#' that marks valid entry|
+| **Bytes** | **Content** |
+| :--- | :--- |
+| 0    | '#' marks valid directory entry |
 
 
 ### Autorunning custom ROM
