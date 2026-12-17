@@ -39,7 +39,7 @@ Program directory consists of 28-bytes entries that describe programs included i
 | :---  | :--- |
 | 0     | '#' marks valid directory entry |
 | 1-18  | Program name filled with spaces (ASCII) |
-| 19-20 | Number of KB where program starts (later recalculated into required bank number) |
+| 19-20 | Number of KB where program starts (recalculated into required bank number) |
 | 21    | Program size in KB (for menu) |
 | 22-23 | Program size in bytes (limited to 16KB in python tool) |
 | 24-25 | Autostart line number or zero |
