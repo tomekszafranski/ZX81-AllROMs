@@ -35,7 +35,7 @@ Memory map looks as follows:
 ### Program directory
 
 Program directory consists of 28-bytes entries that describe programs included into compilation. Maximum number of programs is 144 (9 menu pages x 16 programs). Directory is built automatically by python tool described later. Anatomy of the entry is shown below.
-| **Byte** | **Content** |
+| **Byte number** | **Meaning** |
 | :---  | :--- |
 | 0     | '#' marks valid directory entry |
 | 1-18  | Program name filled with spaces |
