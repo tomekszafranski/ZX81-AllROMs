@@ -77,7 +77,7 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates re
 
 ## Asembly
 
-KiCad PCB design is show below. 
+KiCad PCB v4 design is shown below. 
 
 <img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
 
