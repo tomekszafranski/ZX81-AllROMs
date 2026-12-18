@@ -71,9 +71,9 @@ Preparing EPROM content requires merging code and all programs into one file tog
 
 * _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma. 
 
-* _romsize_ is EPROM size in KB (used to check if all programs fit)
+* _romsize_ is EPROM size in KB (used to check if programs fit)
 
-Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for EPROM.
+Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
 
 ## Asembly
 
