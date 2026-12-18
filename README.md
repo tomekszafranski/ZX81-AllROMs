@@ -1,6 +1,6 @@
 # ZX81-AllROMs
 
-## THIS REPOSITORY IS CURRENTLY BEING DEVELOPED - PLEASE COME BACK IN COUPLE OF DAYS... THANK YOU! 
+## THIS REPOSITORY IS CURRENTLY UNDER CONSTRUCTION - PLEASE COME BACK IN COUPLE OF DAYS... THANK YOU! 
 
 ## Why?
 Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no color, no sound and poor flat keyboard) but with 1.5 million units sold, has its place in computer history as well. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
@@ -81,7 +81,7 @@ KiCad PCB design is show below.
 
 <img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
 
-Before you can make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program, you have to compile *.PLD file using [WINCUPL](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool).
+Before you can make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program, you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool).
 
 ## Remarks
 
