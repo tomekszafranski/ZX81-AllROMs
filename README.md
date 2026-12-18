@@ -93,9 +93,9 @@ Before you make it run you have to program your EPROM and also GAL chip (choose 
 
 * As a tribute to Will Rigter and his [AUTOBASIC](https://quix.us/timex/rigter/AutoBasic.html) code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic is run.
 
-* Code was compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
+* Z80 code was compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
 
-* Additional testing done by Miroslav Cina. Thank you!
+* Additional testing (to be) done by Miroslav Cina. Thank you!
 
 Have fun!
 
