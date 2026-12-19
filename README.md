@@ -83,13 +83,13 @@ KiCad PCB v4 design is shown below.
 
 You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to switch for different size IC.
 
-Board is mounted vertically soldering side to user.
+Board is mounted vertically, solder side to user.
 
 Before you make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program, you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
 
 ## Remarks
 
-* Programs mostly requires 16KB of RAM, but since we have RAM onboard I skipped this check.
+* Programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check.
 
 * If you have any problem running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line potentially should be started from or which features (32KB RAM, WRX) are required.
 
