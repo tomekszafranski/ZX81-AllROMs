@@ -80,12 +80,13 @@ Before you make it run you have to program your EPROM and also GAL chip (choose 
 
 ### Menu
 
-After autostart menu is displayed. Navigation using listed keys.
+After automated start, menu is displayed. Navigation using keys listed at the bottom.
 
 <img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
 
 ### EPROM Builder tool
-Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
+
+It is possible and recommended to prepare your own favorite compilations. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
