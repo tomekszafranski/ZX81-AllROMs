@@ -67,9 +67,9 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 ### EPROM Builder tool
 Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
 
-``python buildallroms.py listfile romsize``
+``python buildallroms.py list romsize``
 
-* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma. 
+* _list_ is file name of list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma. 
 
 * _romsize_ is EPROM size in KB (used to check if programs fit)
 
