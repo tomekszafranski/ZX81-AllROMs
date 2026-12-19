@@ -69,7 +69,7 @@ Preparing EPROM content requires merging code, dynamically built program directo
 
 ``python buildallroms.py listfile romsize``
 
-* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name separated by comma. 
+* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
 
 * _romsize_ is EPROM size in KB (used to check if programs fit)
 
