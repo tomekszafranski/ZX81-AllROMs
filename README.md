@@ -75,6 +75,12 @@ Preparing EPROM content requires merging code, dynamically built program directo
 
 Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
 
+### Menu
+
+After autostart menu is displayed. Navigation using listed keys.
+
+<img width="1858" height="1348" alt="screen" src="https://github.com/user-attachments/assets/219eb900-bbf5-41a6-8783-c9ae24f637de" />
+
 ## Asembly
 
 KiCad PCB v4 design is shown below. 
