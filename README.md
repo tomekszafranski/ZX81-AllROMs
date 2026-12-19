@@ -79,7 +79,7 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates re
 
 After autostart menu is displayed. Navigation using listed keys.
 
-<img width="1858" height="1348" alt="screen" src="https://github.com/user-attachments/assets/219eb900-bbf5-41a6-8783-c9ae24f637de" />
+<img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
 
 ## Asembly
 
