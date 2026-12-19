@@ -60,7 +60,7 @@ Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - 
 
 Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 second.
 
-### 32 KB of RAM and WRX (FOR VERSION 5 OF PCB)
+### 32 KB of RAM and WRX (FOR PCB v5)
 
 [add when tested]
 
