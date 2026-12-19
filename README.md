@@ -86,7 +86,7 @@ After automated start, menu is displayed. Navigation using keys listed at the bo
 
 ### EPROM Builder tool
 
-It is possible and recommended to prepare your own favorite compilations. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
+It is possible and absolutely recommended to prepare your own compilations of favorite program/games. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
