@@ -64,23 +64,6 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 
 Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see /RAM_OE = /RD + /RFSH that is needed for WRX is still implemented with diodes. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. I had also to add 33pF capacitor to RAM /CS line, for the same reason (here, I really had artifacts).
 
-### EPROM Builder tool
-Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
-
-``python buildallroms.py listfile romsize``
-
-* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
-
-* _romsize_ is EPROM size in KB (used to check if programs fit)
-
-Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
-
-### Menu
-
-After autostart menu is displayed. Navigation using listed keys.
-
-<img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
-
 ## Asembly
 
 KiCad PCB v4 design is shown below. 
@@ -92,6 +75,25 @@ You should use sockets at least for EPROM (change for another one) and GAL (repr
 Board is mounted vertically, solder side to user.
 
 Before you make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
+
+## Usage
+
+### Menu
+
+After autostart menu is displayed. Navigation using listed keys.
+
+<img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
+
+### EPROM Builder tool
+Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
+
+``python buildallroms.py listfile romsize``
+
+* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
+
+* _romsize_ is EPROM size in KB (used to check if programs fit)
+
+Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
 
 ## Remarks
 
