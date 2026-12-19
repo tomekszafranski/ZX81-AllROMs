@@ -80,7 +80,7 @@ Before you make it run you have to program your EPROM and also GAL chip (choose 
 
 ### Menu
 
-After automated start, menu screen is displayed. Navigation is possible using keys listed at the bottom.
+After automated start (take 1-2 seconds to test 16KB of memory), menu screen is displayed. Navigation using keys listed at the bottom.
 
 <img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
 
