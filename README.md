@@ -60,9 +60,9 @@ Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - 
 
 Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 second.
 
-### 32 KB of RAM and WRX (for comming PCB v5)
+### 32 KB of RAM and WRX
 
-32KB RAM solution is based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram). As you may see /RAM_OE = /RD or /RFSH is needed for WRX is implemented with diodes. It's more reasonable then adding another GAL or logic IC just for this one operation.
+Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see /RAM_OE = /RD or /RFSH that is needed for WRX is still implemented with diodes. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin just to be sure that it is not low during switching what would corrupt the picture. I had also to add 33pF capacitor to RAM CS line for the same reason.
 
 ### EPROM Builder tool
 Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
