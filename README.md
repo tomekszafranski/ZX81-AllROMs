@@ -1,4 +1,3 @@
-<img width="734" height="459" alt="commandline" src="https://github.com/user-attachments/assets/25d1f489-1586-4193-b9d3-a37160d9a531" />
 # ZX81-AllROMs
 
 ## THIS REPOSITORY IS CURRENTLY UNDER CONSTRUCTION - PLEASE COME BACK ON 1ST OF JANUARY... THANK YOU! 
