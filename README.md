@@ -2,7 +2,7 @@
 
 ## THIS REPOSITORY IS CURRENTLY UNDER CONSTRUCTION - PLEASE COME BACK ON 1ST OF JANUARY... THANK YOU! 
 
-## Why?
+## 0. Why?
 Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no color, no sound and poor flat keyboard) but with 1.5 million units sold, has its place in computer history as well. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
 
 If you are a real fan, you would probably load it from original tape (assuming you have wide collection). A bit simpler solution would be to use modern [Maxduino](https://lotharek.pl/productdetail.php?id=409) device that allows to load programs in a old fashion way (long) but from SD card instead of tape (this would also be the case for new games). On the other hand, if you do really "serious stuff" you probably already have the more convenient but difficult to get solution like [ZXpand](https://www.tindie.com/products/easypcb/zxpand-zx81-timex-1000-sd-card-interface-zxpand/) (storage, sound and joystick in one). However, for most of users, the simplest approach would be to connect a device that lets you choose from collection of best programs and games and run selected one by pressing a button (as a matter of fact, there was a cartridge solution [TS 1510](https://www.timexsinclair.com/product/ts-1510-cartridge-player/index.html) for [Timex 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/index.html) but there were only four cartridges released).
@@ -11,7 +11,7 @@ The goal of this project was to build a device that could be easily connected to
 
 _Note: I admit I had challenges with this project that I could not resolve for some time due to limited resources available on a subject and - unfortunately - generally low quality of some github repositories (e.g. projects that have never been built or code that has never been tested). That is why I've decided to describe/discuss design and solution in more details._
 
-## Design
+## 1. Design
 
 Generally speaking, to build such a dream device, couple of things have to be designed/problems have to be solved. First, we have to choose EPROM chip/chips that will hold our programs. Chip should be in DIP package so that, not only it's period correct but can be easily reprogrammed by user, because we assume that user builds his/her own program collection. Chosen memory should be big enough to store whole collection of games - 100 would make sense to me. Because ZX81 address space is very small, we need means to access that "huge" EPROM in tiny address space. Also, as we plan to have many programs, we need a menu system that will allow to choose required one. We also need EPROM to store this menu program itself. After selecting a program, it should be copied to RAM and started automatically. It would be nice if menu show up automatically after powering up. Loading programs should be quick - approx. 1 second would be OK and do not forget about 16KB (or more?) of RAM. And finally, as Steve Wozniak liked it - as few chips as possible :-) 
 
@@ -64,7 +64,7 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 
 Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see /RAM_OE = /RD + /RFSH that is needed for WRX is still implemented with diodes. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. I had also to add 33pF capacitor to RAM /CS line, for the same reason (here, I really had artifacts).
 
-## Asembly
+## 2. Asembly
 
 KiCad PCB v4 design is shown below. 
 
@@ -76,7 +76,7 @@ Board is mounted vertically, solder side to user.
 
 Before you make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
 
-## Usage
+## 3. Usage
 
 ### Menu
 
@@ -96,7 +96,7 @@ It is possible and absolutely recommended to prepare your own compilations of fa
 
 Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
 
-## Remarks
+## 4. Remarks
 
 * Modern programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check and saved some bytes.
 
