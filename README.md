@@ -3,11 +3,11 @@
 ## THIS REPOSITORY IS CURRENTLY UNDER CONSTRUCTION - PLEASE COME BACK ON 1ST OF JANUARY... THANK YOU! 
 
 ## 0. Why?
-Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no color, no sound and poor flat keyboard) but with 1.5 million units sold, has its place in computer history as well. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
+Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no colour, no sound and poor flat keyboard) but with 1.5 million units sold, has its place in computer history as well. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
 
 If you are a real fan, you would probably load it from original tape (assuming you have wide collection). A bit simpler solution would be to use modern [Maxduino](https://lotharek.pl/productdetail.php?id=409) device that allows to load programs in a old fashion way (long) but from SD card instead of tape (this would also be the case for new games). On the other hand, if you do really "serious stuff" you probably already have the more convenient but difficult to get solution like [ZXpand](https://www.tindie.com/products/easypcb/zxpand-zx81-timex-1000-sd-card-interface-zxpand/) (storage, sound and joystick in one). However, for most of users, the simplest approach would be to connect a device that lets you choose from collection of best programs and games and run selected one by pressing a button (as a matter of fact, there was a cartridge solution [TS 1510](https://www.timexsinclair.com/product/ts-1510-cartridge-player/index.html) for [Timex 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/index.html) but there were only four cartridges released).
 
-The goal of this project was to build a device that could be easily connected to any ZX81, has a RAM extension (in case you don't have one or can't connect another module) and allows to instantly load one of your favorite programs. 
+The goal of this project was to build a device that could be easily connected to any ZX81, has a RAM extension (in case you don't have one or can't connect another module) and allows to instantly load one of your favourite programs. 
 
 _Note: I admit I had challenges with this project that I could not resolve for some time due to limited resources available on a subject and - unfortunately - generally low quality of some github repositories (e.g. projects that have never been built or code that has never been tested). That is why I've decided to describe/discuss design and solution in more details._
 
@@ -27,7 +27,7 @@ We use 8KB custom ROM address space 2000h-2FFFh. This space is divided into two 
 
 | **Address range** | **Content** |
 | :--- | :--- |
-| 2000h-2FFFh | Decoding logic disables banking mechanism (register outputs in high impedance state) so this coresponds to first 4KB of EPROM. As a matter of fact, as code uses less then 1KB, the only area that is active is 2400-27FFh. Remaining 3KB ia not decoded nor used, potentially to be used by others extensions |
+| 2000h-2FFFh | Decoding logic disables banking mechanism (register outputs in high impedance state) so this corresponds to first 4KB of EPROM. As a matter of fact, as code uses less then 1KB, the only area that is active is 2400-27FFh. Remaining 3KB is not decoded nor used, potentially to be used by others extensions |
 | 3000h-3FFFh | 4KB data space, maps to selected EPROM bank (to change bank, write to IO port 7Fh) |
 | 4000h-7FFFh | onboard 16KB of RAM (original RAM is disabled) |
 
@@ -64,7 +64,7 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 
 Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see /RAM_OE = /RD + /RFSH that is needed for WRX is still implemented with diodes. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. I had also to add 33pF capacitor to RAM /CS line, for the same reason (here, I really had artifacts).
 
-## 2. Asembly
+## 2. Assembly
 
 KiCad PCB v4 design is shown below. 
 
@@ -86,7 +86,7 @@ After automated start (it takes 1-2 seconds to test 16KB of memory), menu screen
 
 ### EPROM Builder tool
 
-It is possible and absolutely recommended to prepare own compilations of favorite program/games. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
+It is possible and absolutely recommended to prepare own compilations of favourite program/games. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
