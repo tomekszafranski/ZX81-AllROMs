@@ -91,7 +91,7 @@ Before you make it run you have to program your EPROM and also GAL chip (choose 
 
 * Modern programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check.
 
-* If you have problems running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line potentially should be started from or which features (32KB RAM, WRX) are required.
+* If you have problems running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line should it be started from or which features (32KB RAM, WRX) are required.
 
 * As a tribute to Will Rigter and his [AUTOBASIC](https://quix.us/timex/rigter/AutoBasic.html) code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic is run.
 
