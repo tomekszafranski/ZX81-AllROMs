@@ -28,7 +28,7 @@ We use 8KB custom ROM address space 2000h-2FFFh. This space is divided into two 
 | **Address range** | **Content** |
 | :--- | :--- |
 | 2000h-2FFFh | Decoding logic disables banking mechanism (register outputs in high impedance state) so this coresponds to first 4KB of EPROM. As a matter of fact, as code uses less then 1KB, the only area that is active is 2400-27FFh. Remaining 3KB ia not decoded nor used, potentially to be used by others extensions |
-| 3000h-3FFFh | 4KB data space, maps to selected EPROM bank (to switch bank write to IO port 7Fh) |
+| 3000h-3FFFh | 4KB data space, maps to selected EPROM bank (to change bank, write to IO port 7Fh) |
 | 4000h-7FFFh | standard 16KB of RAM |
 
 ### Program directory
