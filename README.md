@@ -19,7 +19,7 @@ Generally speaking, to build such a dream device, couple of things have to be de
 
 Following EPROM chips in DIP package have been tested:
 * 28-pin EEPROM W27C512 - this is only 64KB, but might be good for start or for testing as it is commonly available
-* 32-pin EEPROMs W27C010/W27C020/W27E040 - similar to above but 128/256/512 KB
+* 32-pin EEPROMs W27C010/W27C020/W27E040 - same as above but 128/256/512 KB
 * 32-pin FLASH 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
 * 42-pin UV EPROMs 27C800/27C160, which have bigger capacity - 1/2 MB, but are 42-pin ICs that require special [programming adapter](https://ccomodore64.blogspot.com/2020/06/programowanie-pamieci-m27c800-i.html).
 
