@@ -1,3 +1,4 @@
+<img width="734" height="459" alt="commandline" src="https://github.com/user-attachments/assets/25d1f489-1586-4193-b9d3-a37160d9a531" />
 # ZX81-AllROMs
 
 ## THIS REPOSITORY IS CURRENTLY UNDER CONSTRUCTION - PLEASE COME BACK ON 1ST OF JANUARY... THANK YOU! 
@@ -93,6 +94,8 @@ It is possible and absolutely recommended to prepare your own compilations of fa
 * _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
 
 * _romsize_ is EPROM size in KB (used to check if programs fit)
+
+<img width="734" height="459" alt="commandline" src="https://github.com/user-attachments/assets/54ea48c0-e5b4-49f7-b3b7-5942cd4a787d" />
 
 Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
 
