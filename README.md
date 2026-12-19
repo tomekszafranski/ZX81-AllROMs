@@ -89,7 +89,7 @@ Before you make it run you have to program your EPROM and also GAL chip (choose 
 
 ## Remarks
 
-* Programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check.
+* Modern programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check.
 
 * If you have any problem running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line potentially should be started from or which features (32KB RAM, WRX) are required.
 
