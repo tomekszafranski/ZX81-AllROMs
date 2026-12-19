@@ -98,6 +98,8 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates re
 
 <img width="734" height="459" alt="commandline" src="https://github.com/user-attachments/assets/54ea48c0-e5b4-49f7-b3b7-5942cd4a787d" />
 
+'*" after program size indicates that autostart lines has been set for given program.
+
 ## 4. Remarks
 
 * Modern programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check and saved some bytes.
