@@ -90,7 +90,7 @@ It is possible and absolutely recommended to prepare own compilations of favorit
 
 ``python buildallroms.py listfile romsize``
 
-* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS subdirectory. Names on the list should corespond to filenames without extension. If ';' is first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
+* _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS sub-directory. Names on the list should correspond to filenames without extension. If semicolon is the first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
 
 * _romsize_ is EPROM size in KB (used to check if programs fit)
 
@@ -98,7 +98,7 @@ Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates re
 
 <img width="734" height="459" alt="commandline" src="https://github.com/user-attachments/assets/54ea48c0-e5b4-49f7-b3b7-5942cd4a787d" />
 
-'*" after program size indicates that autostart lines has been set for given program.
+Asterisk after program's size indicates that autostart lines has been set for given program.
 
 ## 4. Remarks
 
