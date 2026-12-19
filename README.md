@@ -58,7 +58,7 @@ ZX81 programs and games come in a form of P-files which are really dumps of memo
 
 Most of modern games will autostart if we jump into NEXT-LINE routine (0676h) - they have embedded address of next line to be executed in NXTLIN system variable (4029h). But some, especially older Basic programs will not start automatically and needs to be started manually by issuing _RUN_ or _RUN line_number_ (one reason for this being the fact that SAVE was often a part of the code and should be omitted in normal run). In such cases, identified _line_number_ can be turned into line address using LINE-ADDR routine and put into NXTLIN variable before transitioning to BASIC. This will spare us manually starting or modifying P-file. 
 
-Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 second.
+Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 seconds.
 
 ### 32 KB of RAM and WRX
 
@@ -80,13 +80,13 @@ Before you make it run you have to program your EPROM and also GAL chip (choose 
 
 ### Menu
 
-After automated start (take 1-2 seconds to test 16KB of memory), menu screen is displayed. Navigation using keys listed at the bottom.
+After automated start (it takes 1-2 seconds to test 16KB of memory), menu screen is displayed. Navigation using keys listed at the bottom.
 
 <img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
 
 ### EPROM Builder tool
 
-It is possible and absolutely recommended to prepare your own compilations of favorite program/games. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
+It is possible and absolutely recommended to prepare own compilations of favorite program/games. All you need is a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that.
 
 ``python buildallroms.py listfile romsize``
 
