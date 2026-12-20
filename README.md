@@ -94,7 +94,7 @@ It is possible and absolutely recommended to prepare own compilations of favouri
 
 * _romsize_ is EPROM size in KB (used to check if programs fit)
 
-Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning EPROM.
+Script looks for 4KB _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning into EPROM.
 
 <img width="734" height="459" alt="commandline" src="https://github.com/user-attachments/assets/54ea48c0-e5b4-49f7-b3b7-5942cd4a787d" />
 
