@@ -62,7 +62,7 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 
 ### NEW vs Reset
 
-If you simply run games, probably system behavior after NEW command (when you quit to Basic) does not matter to you, but if you think about it - menu shouldn't be shown. Unfortunately, the only distinction (without modifying ROM) between NEW command and start/reset condition is being in NEW-COMMAND routine. So to fix it, we have to add mechanism similar to autorun - detect memory read in this area and substitute original bytes with ours. Our code here has to do one thing - set marker for NEW. It turns out, that DE registers are not used through all initialization so we set them to possibly unique value which is checked at the end of initialization to decide if custom program should be run.
+If you simply run games, probably system behavior after NEW command (when you quit to Basic) does not matter to you, but if you think about it - menu shouldn't be shown. Unfortunately, the only distinction (without modifying ROM) between NEW command and start/reset condition is being in NEW-COMMAND routine. So to fix it, we have to add mechanism similar to autorun - detect memory read in this area and substitute original bytes with ours code that has one thing to do - set marker for NEW. It turns out, that DE registers are not used through all initialization so we set them to possibly unique value which is checked at the end of initialization to decide if custom program should be run.
 
 ### 32 KB of RAM and WRX
 
