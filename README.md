@@ -76,7 +76,7 @@ Board is mounted vertically, solder side to user.
 
 | **Jumper** | **Usage** |
 | :--- | :--- |
-| "27160" on component side | Optional. The bigest 2MB chip is accessed as two independent 1MB parts. This jumper (or you may install a switch) select with part is avaialble |
+| "27160" on component side | Optional. The bigest 2MB chip is accessed as two independent 1MB compilations. This jumper (or you may install a switch) select with part is active |
 | 32/42pin vs 28pin solder jumper | Required. This is just in case you want to experiment with small W27C512 chip, in all other cases solder 32/42 pin part |
 | "Disable ZX81 RAM" solder jumper | Required. This disables ZX81 RAM (/RAMCS line) and should be on expect for rare cases that you have other RAM  |
 
