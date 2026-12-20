@@ -69,7 +69,7 @@ Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://git
 KiCad PCB v4 design and upcomming v5 are shown below. 
 
 | <img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" /> |<img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" /> |
-
+| :---: | :---: |
 You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to switch for different size IC.
 
 Board is mounted vertically, solder side to user.
