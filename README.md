@@ -76,6 +76,10 @@ Board is mounted vertically, solder side to user.
 
 Before you make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
 
+Upcomming PCB v5.
+
+<img width="765" height="967" alt="pcbv5" src="https://github.com/user-attachments/assets/a005589c-126f-4f22-be1b-17ded85a0ef6" />
+
 ## 3. Usage
 
 ### Menu
