@@ -62,7 +62,7 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 
 ### 32 KB of RAM and WRX
 
-Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see /RAM_OE = /RD + /RFSH that is needed for WRX is still implemented with diodes. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. I had also to add 33pF capacitor to RAM /CS line, for the same reason (here, I really had artifacts).
+Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see, logic /RAM_OE = /RD + /RFSH that is needed for WRX (additional data is read during refresh cycle) is implemented with diodes and not in GAL, because there is no more available pins. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. I had also to add 33pF capacitor to RAM /CS line, for the same reason (here, I really had artifacts).
 
 ## 2. Assembly
 
