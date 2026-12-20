@@ -110,7 +110,7 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 * Z80 code was compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
 
-* User interface inspired by similar solution by Miroslav Cina, who has also performed extensive tests. Thank you!
+* Design of user interface inspired by similar solution by Miroslav Cina, who has also performed extensive tests. Thank you!
 
 Have fun!
 
