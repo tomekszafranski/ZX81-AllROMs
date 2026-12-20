@@ -66,7 +66,7 @@ Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://git
 
 ## 2. Assembly
 
-KiCad PCB v4 design and upcomming v5 are shown below. 
+KiCad PCB v4 is shown below. 
 
 <img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
 
