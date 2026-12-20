@@ -60,6 +60,11 @@ Most of modern games have embedded address of next line to be executed in NXTLIN
 
 Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 seconds.
 
+
+### NEW vs. Reset
+
+If you simply run games, probably system behavior after NEW command (when you quit to Basic) does not matter to you but menu shouldn't be shown. Unfortunately, the only distinction (without modifying ROM) between NEW command and start/reset is being in NEW COMMAND routine. So to fix it we have to add mechanism similar to autorun - detect memory read and substitute original bytes with ours. Our code has to do only one thing - set mmarker for NEW. It turns out the that DE regiters are not used through all initialization routine.
+
 ### 32 KB of RAM and WRX
 
 Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project. As you may see, logic /RAM_OE = /RD + /RFSH that is needed for WRX (additional data is read during refresh cycle) is implemented with diodes and not in GAL, because there is no more available pins. It's more reasonable then adding another GAL or logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. I had also to add 33pF capacitor to RAM /CS line, for the same reason (here, I really had artifacts).
