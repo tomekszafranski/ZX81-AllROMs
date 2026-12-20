@@ -77,8 +77,8 @@ Board is mounted vertically, solder side to user.
 | **Jumper** | **Usage** |
 | :--- | :--- |
 | "27160" on component side | Optional. The bigest 2MB chip is accessed as two independent 1MB compilations. This jumper (or you may install a switch) select with part is active |
-| 32/42pin vs 28pin solder jumper | Required. This is just in case you want to experiment with small W27C512 chip, in all other cases solder 32/42 pin part |
-| "Disable ZX81 RAM" solder jumper | Required. This disables ZX81 RAM (/RAMCS line) and should be on expect for rare cases that you have other RAM  |
+| "32/42pin vs 28pin" solder jumper | Required. This is just in case you want to experiment with small W27C512 chip, in all other cases, solder 32/42 pin side |
+| "Disable ZX81 RAM" solder jumper | Required. This disables ZX81 RAM (/RAMCS line to +5V) and should be on expcept for rare cases where you don't use RAM on this PCB  |
 
 Before you make it run you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
 
