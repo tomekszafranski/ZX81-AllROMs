@@ -41,7 +41,7 @@ Program directory consists of 28-bytes entries that describe programs included i
 | 19-20 | KB (8..1023) where program starts, later recalculated into required bank number. Program's start is aligned to full KB but don't have to start from beginning of 4KB bank - which minimize wasted memory. |
 | 21    | Program size in KB (for menu) |
 | 22-23 | Program size in bytes (limited to 16KB by python tool) |
-| 24-25 | Autostart line number or zero if feature not used |
+| 24-25 | Autostart line number or zero if option is not used |
 | 26-27 | not used (FFh) |
 
 ### Autorunning custom ROM
