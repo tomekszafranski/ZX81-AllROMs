@@ -74,9 +74,11 @@ KiCad PCB v4 is shown below.
 
 <img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
 
-You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to fit different ICs.
+Upcomming PCB v5.
 
-Board is mounted vertically, solder side to user.
+<img width="765" height="967" alt="pcbv5" src="https://github.com/user-attachments/assets/a005589c-126f-4f22-be1b-17ded85a0ef6" />
+
+You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to fit different ICs. Board is mounted vertically, solder side to user.
 
 | **Jumper** | **Usage** |
 | :--- | :--- |
@@ -85,10 +87,6 @@ Board is mounted vertically, solder side to user.
 | "Disable ZX81 RAM" solder jumper | Required. This disables ZX81 RAM (/RAMCS line to +5V) and should be closed except for rare cases where you don't use external RAM |
 
 Before you connect it you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
-
-Upcomming PCB v5.
-
-<img width="765" height="967" alt="pcbv5" src="https://github.com/user-attachments/assets/a005589c-126f-4f22-be1b-17ded85a0ef6" />
 
 ## 3. Usage
 
