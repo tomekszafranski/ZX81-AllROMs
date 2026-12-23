@@ -67,6 +67,7 @@ If you simply run games, probably system behavior after NEW command (when you qu
 ### 32 KB of RAM and WRX
 
 Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project (with some modifications). As you may see, logic /RAM_OE = /RD + /RFSH that is needed for WRX (additional data is read during refresh cycle) is implemented with diodes and not in GAL, simply because there were no more available pins. It's more reasonable then adding another GAL or even logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. Also, a capacitor is on RAM /CS line to add some delay, for the same reason (here, I really had artifacts). According to shared knowledge, the best tool for testing WRX/HRG is [MaxDemo](https://bodo4all.fortunecity.ws/zx/maxdemo.html) by Bodo Wenzel.
+
 EDIT: After a while artifact appeared again. After empirical examination (touching pin with your finger which has capacity to ground) - I've added 33pF capacitor to D1 :-)
 
 ## 2. Assembly
