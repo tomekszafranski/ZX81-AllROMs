@@ -98,7 +98,7 @@ After automated start (it takes about 2 seconds to test 16KB of memory), menu sc
 
 ### EPROM Builder tool
 
-**It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that. Of course, you need [Python](https://www.python.org/downloads/) installed.
+**It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that (of course, you need [Python](https://www.python.org/downloads/) installed for this to run).
 
 ``python buildallroms.py listfile romsize``
 
