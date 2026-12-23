@@ -60,7 +60,7 @@ Most of modern games have embedded address of next line to be executed in NXTLIN
 
 Program is copied into RAM using LDIR command, which is executed couple of times for subsequent banks. Copying time for 16KB program is 0.11 seconds.
 
-### NEW vs Reset
+### NEW vs Reset 
 
 If you simply run games, probably system behavior after NEW command (when you quit to Basic) does not matter a lot to you, but if you think about it - menu shouldn't be shown. Unfortunately, the only distinction (without modifying ROM) between NEW command and start/reset condition is being in NEW-COMMAND routine (at 03CBh). So to fix it, we have to add mechanism similar to autorun - detect memory read in this area (03Cxh) and substitute original bytes with our code that has one thing to do - set marker for NEW. It turns out, that DE registers are not used through all initialization, so we set them to possibly unique value, which is checked later at the end of initialization to decide, if custom program (menu) should be run.
 
@@ -98,7 +98,7 @@ After automated start (it takes about 2 seconds to test 16KB of memory), menu sc
 
 ### EPROM Builder tool
 
-**It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that. If you don't have it - install here.
+**It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that. Of course, you need [Python](https://www.python.org/downloads/) installed.
 
 ``python buildallroms.py listfile romsize``
 
