@@ -127,7 +127,11 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 * Z80 code was compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
 
+## 5. Credits
+
 * Design of user interface inspired by similar solution by Miroslav Cina, who has also performed extensive tests. Thank you!
+
+* 32KB RAM is based on [ZX81-Etxenral_RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project by Thomas Heckmann. Great work!
 
 Have fun!
 
