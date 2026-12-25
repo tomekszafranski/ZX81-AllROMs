@@ -23,12 +23,12 @@ Following EPROM chips in DIP package have been tested:
 * 32-pin FLASH memory 29F010/29F020/29F040 or 39SF010/39SF020/39SF040 - 128/256/512 KB
 * 42-pin UV EPROMs 27C800/27C160, which have biggest capacity - 1/2 MB, but require special [programming adapter](https://ccomodore64.blogspot.com/2020/06/programowanie-pamieci-m27c800-i.html) and UV eraser, if you want to change content.
 
-We use 8KB custom ROM address space 2000h-3FFFh. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism: EPROM's A0...A11 are connected to address bus and A12...A19 comes from bank register 74LS574. Register stores 8-bit bank number that selects one of 256 x 4KB banks (maximum capacity 1MB). This register has tri-states outputs that allows to switch off banking (outputs are pulled down, so disabling means in fact bank 0 is active). Bank 0 contains code, bank 1 contains program directory and banks 2-255 contain programs. 27C160 is 2MB and is accessible as two independent 1MB parts selected by jumper. Memory map looks as follows:
+We use 8KB custom ROM address space 2000h-3FFFh. This space is divided into two areas: 4KB for code and 4KB for data. To access big EPROM in small data space we use banking mechanism: EPROM's A0...A11 are connected to address bus and A12...A19 comes from bank register 74LS574. Register stores 8-bit bank number that selects 1 of 256, 4KB banks (maximum capacity 1MB). This register has tri-states outputs that allows to switch off banking (outputs are pulled down, so disabling means in fact bank 0 is active). Bank 0 contains code, bank 1 contains program directory and banks 2-255 contain programs. 27C160 is 2MB chip and is accessible as two independent 1MB parts selected by jumper. Memory map looks as follows:
 
 | **Address range** | **Content** |
 | :--- | :--- |
 | 2000h-2FFFh | Decoding logic disables banking mechanism (register outputs in high impedance state) so this corresponds to first 4KB of EPROM. As a matter of fact, as code uses only 1KB, the only area that is active is 2400-27FFh. Remaining 3KB is not decoded nor used, potentially to be used by others extensions |
-| 3000h-3FFFh | 4KB data space, maps to selected EPROM bank (to change bank, write to IO port 7Fh) |
+| 3000h-3FFFh | 4KB data space window, which 4KB of EPROM data is visible here is determined by bank (to change bank, write to IO port 7Fh) |
 | 4000h-7FFFh | onboard 16KB of RAM (original RAM is disabled) |
 
 ### Program directory
