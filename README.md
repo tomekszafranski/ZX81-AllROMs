@@ -70,7 +70,7 @@ Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://git
 
 As you may see, logic /RAM_OE = /RD + /RFSH that is needed for WRX (additional data is read during refresh cycle) is implemented with diodes and not in GAL, simply because there were no more available pins. It's more reasonable then adding another GAL or even logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. Also, a capacitor on RAM /CS line to add some delay, for the same reason (here, I really had artifacts). According to shared knowledge, the best tool for testing WRX/HRG is [MaxDemo](https://bodo4all.fortunecity.ws/zx/maxdemo.html) by Bodo Wenzel.
 
-Unfortunately, this is theory. I reality, making WRX work is much more difficult because it totally depends on a machine - something that works for one setup might not work for another. E.g. I've noticed artifacts appeared again. After empirical investigation (touching pins with your finger, which has capacity to ground) - I've added 33pF capacitor to D1 :-) Worked great, but only for this machine.
+Unfortunately, this is theory. I reality, making WRX work is much more difficult because it totally depends on a machine - something that works for one setup might not work for another. E.g. I've noticed artifacts appeared again. After empirical investigation (touching pins with your finger, which has capacity to ground) - I've added 33pF capacitor to D1 :-) Worked great, but only for this machine. Good news is it does matter only when you run program that requires WRX.
 
 ## 2. Assembly
 
