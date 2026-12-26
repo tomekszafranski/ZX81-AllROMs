@@ -77,7 +77,7 @@ Unfortunately, this is theory. I reality, making WRX work is much more difficult
 
 ## 2. Assembly
 
-KiCad PCB v5 is shown below.
+KiCad design for PCB v5 is shown below.
 
 <img width="765" height="967" alt="pcbv5" src="https://github.com/user-attachments/assets/a005589c-126f-4f22-be1b-17ded85a0ef6" />
 
