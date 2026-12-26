@@ -111,7 +111,8 @@ After automated start (it takes about 2 seconds to test 16KB of memory), menu sc
 
 * _listfile_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS sub-directory. Names on the list should correspond to filenames without extension. If semicolon is the first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. 
 
-``Against Elements
+```
+Against Elements
 ;Boulder Logic
 Cosmic Payback
 Manic Miner
@@ -122,7 +123,7 @@ Rocket Man
 Sea War
 The Gauntlet,1
 ZX-Galaxians,20
-;One Little Ghos``
+```
 
 * _romsize_ is EPROM size in KB (used to check if programs fit)
 
