@@ -69,7 +69,7 @@ As a tribute to Will Rigter and his [AUTOBASIC](https://quix.us/timex/rigter/Aut
 
 ### 32 KB of RAM and WRX
 
-Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project (with some modifications). 32KB of RAM is mostly used for programs that utilities High Resolution Graphics (HRG) mechanism, WRX being the most popular one. Additional 16KB appears in 8000h-BFFFh region, resulting in continuous 32KB from 4000h. Explicit setting 32KB is not needed for running games, so if you want it in Basic, issue NEW command.
+Board features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project (with some modifications). 32KB of RAM is mostly used for programs that utilities High Resolution Graphics (HRG) mechanism, WRX being the most popular one. Additional 16KB appears in 8000h-BFFFh region, resulting in continuous 32KB from 4000h. Explicit setting 32KB is not needed for running games, so if you want it in Basic, issue NEW command.
 
 As you may noticed on the schematic, logic /RAM_OE = /RD + /RFSH that is needed for WRX (additional data is read during refresh cycle) is implemented with diodes and not in GAL, simply because there were no more available pins. It's more reasonable then adding another GAL or even logic IC just for this one operation. There is additional resistor on RAM /WE pin to ensure that it doesn't fall low during switching by CPU, what would corrupt the picture. Also, a capacitor on RAM /CS line is added to introduce some delay, for the same reason (here, I really had artifacts). According to shared knowledge, the best tool for testing WRX/HRG is [MaxDemo](https://bodo4all.fortunecity.ws/zx/maxdemo.html) by Bodo Wenzel.
 
@@ -77,11 +77,7 @@ Unfortunately, this is theory. I reality, making WRX work is much more difficult
 
 ## 2. Assembly
 
-KiCad PCB v4 is shown below. 
-
-<img width="680" height="859" alt="Zrzut ekranu 2026-12-17 175100" src="https://github.com/user-attachments/assets/2092084b-c6df-4d16-bf41-e9e3590ac6ce" />
-
-Upcomming PCB v5.
+KiCad PCB v5 is shown below.
 
 <img width="765" height="967" alt="pcbv5" src="https://github.com/user-attachments/assets/a005589c-126f-4f22-be1b-17ded85a0ef6" />
 
