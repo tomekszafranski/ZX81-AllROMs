@@ -99,8 +99,6 @@ Before you can use it, you have to program your EPROM and GAL. For EPROM - first
 
 After automated start (it takes about 2 seconds to test 16KB of memory), menu screen is displayed. Navigation using keys listed at the bottom.
 
-<img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
-
 <img width="1920" height="1440" alt="screen2" src="https://github.com/user-attachments/assets/e80d9330-8891-4cfb-911f-42ca463cf5d8" />
 
 ### EPROM Builder tool
