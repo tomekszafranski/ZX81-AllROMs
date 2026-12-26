@@ -123,7 +123,7 @@ The Gauntlet,1
 ZX-Galaxians,20
 ```
 
-* _romsize_ is EPROM size in KB (used for warning if all programs don't fit)
+* _romsize_ is EPROM size in KB (used to check whether programs fit)
 
 Script also search for _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning into EPROM. 
 Asterisk after program's size indicates that autostart lines has been set for it.
