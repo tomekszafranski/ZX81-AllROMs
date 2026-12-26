@@ -86,7 +86,7 @@ You should use sockets at least for EPROM (change for another one) and GAL (repr
 | :--- | :--- |
 | "27C160" on component side | Optional. The bigest 2MB chip is accessed as two independent 1MB compilations. This jumper (or you may install a switch) selects with part is active |
 | "32/42pin vs 28pin" solder jumper | Required. This is just in case you want to experiment with small W27C512 chip, for all other cases, solder 32/42pin side |
-| "Disable ZX81 RAM" solder jumper | Required. This disables ZX81 RAM (/RAMCS line to +5V) and should be closed except for rare cases where you don't use external RAM |
+| "Disable ZX81 RAM" solder jumper | Required. This disables ZX81 RAM (/RAMCS line to +5V) and should be closed except for rare cases when you don't use onboard RAM |
 
 If you do not care for WRX - you may not install: R1, C7 and D3.
 
