@@ -104,9 +104,9 @@ After automated start (it takes about 2 seconds to test 16KB of memory), menu sc
 
 **It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a EPROM programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script to execute whole process (you need [Python](https://www.python.org/downloads/) installed).
 
-``python buildallroms.py proglist romsize``
+``python buildallroms.py prog_list rom_size``
 
-* _proglist_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS sub-directory. Names on the list should correspond to filenames without extension. If semicolon is the first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. See example below.
+* _prog_list_ is list of programs to include into compilation (one program per line). Programs should be in *.p format and located in PROGRAMS sub-directory. Names on the list should correspond to filenames without extension. If semicolon is the first character in line, line is not processed. To add autostart line number for a program, add it after program name, separated by comma. See example below.
 
 ```
 Against Elements
@@ -122,7 +122,7 @@ The Gauntlet,1
 ZX-Galaxians,20
 ```
 
-* _romsize_ is EPROM size in KB (used to check whether programs fit)
+* _rom_size_ is EPROM size in KB (used to check whether programs fit)
 
 Script also search for _code.bin_ file (compiled startup/menu code) and creates result _allroms.bin_ file for burning into EPROM. 
 Asterisk after program's size indicates that autostart lines has been set for it.
