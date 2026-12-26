@@ -65,6 +65,8 @@ Program is copied into RAM using LDIR command, which is executed couple of times
 
 If you simply run games, probably system behavior after NEW command (when you quit to Basic) does not matter a lot to you, but if you think about it - menu shouldn't be shown. Unfortunately, the only distinction (without modifying ROM) between NEW command and start/reset condition is being in NEW-COMMAND routine (at 03CBh). So to fix it, we have to add mechanism similar to autorun - detect memory read in 03Cxh area and substitute original bytes with our code that has one thing to do - set marker for NEW. It turns out, that DE registers are not used through all initialization, so we set them to possibly unique value, which is checked at the end of initialization to decide, if custom program (menu) should be run.
 
+As a tribute to Will Rigter and his [AUTOBASIC](https://quix.us/timex/rigter/AutoBasic.html) code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic is run.
+
 ### 32 KB of RAM and WRX
 
 Version 5 of the PCB features 32KB RAM, based on [ZX81 External RAM](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project (with some modifications). 32KB of RAM is mostly used for programs that utilities High Resolution Graphics (HRG) mechanism, WRX being the most popular one. Additional 16KB appears in 8000h-BFFFh region, resulting in continuous 32KB from 4000h. Explicit setting 32KB is not needed for running games, so if you want it in Basic, issue NEW command.
@@ -137,8 +139,6 @@ Asterisk after program's size indicates that autostart lines has been set for it
 * Modern programs mostly require 16KB of RAM, but since we have RAM onboard I skipped this check.
 
 * If you have problems running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line should it be started from or which features (32KB RAM, WRX) are required.
-
-* As a tribute to Will Rigter and his [AUTOBASIC](https://quix.us/timex/rigter/AutoBasic.html) code, I've also added checking Shift key at start. If pressed during startup or reset, menu is skipped and Basic is run.
 
 * Z80 code was compiled using [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
 
