@@ -101,6 +101,8 @@ After automated start (it takes about 2 seconds to test 16KB of memory), menu sc
 
 <img width="1812" height="1267" alt="screen" src="https://github.com/user-attachments/assets/92117f96-8d93-4e3e-9317-d21b36530d28" />
 
+<img width="1920" height="1440" alt="screen2" src="https://github.com/user-attachments/assets/e80d9330-8891-4cfb-911f-42ca463cf5d8" />
+
 ### EPROM Builder tool
 
 **It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script for that (you need [Python](https://www.python.org/downloads/) installed).
