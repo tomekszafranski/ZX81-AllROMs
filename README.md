@@ -93,7 +93,7 @@ You should use sockets at least for EPROM (change for another one) and GAL (repr
 
 If you do not care for WRX - you may not install: R1, C7 and D3.
 
-Before you connect it you have to program your EPROM and also GAL chip (choose GAL22V10 and load *.JED file), both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
+Before you connect it you have to program your EPROM and also GAL chip: For EPROM, first build your compilation with supplied tool, for GAL: choose GAL22V10 and load *.JED file, both using standard programmer. If you want to change GAL program (should not be needed), you have to compile *.PLD file using [WINCUPL 5.x](https://www.microchip.com/en-us/development-tool/wincupl) tool (yes, this is particularly disturbing old tool that may make you swear).
 
 ## 3. Usage
 
