@@ -78,7 +78,7 @@ Unfortunately, this is theory. I reality, making WRX work is much more difficult
 
 KiCad design for PCB v5 is shown below.
 
-<img width="765" height="967" alt="pcbv5" src="https://github.com/user-attachments/assets/a005589c-126f-4f22-be1b-17ded85a0ef6" />
+<img width="842" height="1070" alt="ZX81AllROMs_board" src="https://github.com/user-attachments/assets/740d6dc1-3b27-4249-adbe-8dfa571ee7a7" />
 
 You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to fit different ICs. Board is mounted vertically, solder side to user.
 
