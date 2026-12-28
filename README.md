@@ -133,7 +133,7 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 ## 4. Remarks
 
-* 16KB or more RAM is required. Program will not run if it detects less.
+* Menu program will not run if less then 16KB RAM is detected.
 
 * PCB v4 is designed for 16KB RAM and PCB v5 is designed for 32KB RAM, but even without RAM they are not compatibile becasue GAL outputs are changed
 
