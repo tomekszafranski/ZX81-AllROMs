@@ -86,7 +86,8 @@ and real version:
 
 
 
-<img width="870" height="1099" alt="ZX81-AllROMs_photo" src="https://github.com/user-attachments/assets/2a425ff5-aa14-4ea2-8d04-dfa92337aefe" />
+<img width="842" height="1064" alt="ZX81-AllROMs_photo" src="https://github.com/user-attachments/assets/891e4a9a-e9ef-4b7c-af60-706473311c60" />
+
 
 
 
