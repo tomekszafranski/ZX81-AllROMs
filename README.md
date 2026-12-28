@@ -82,7 +82,9 @@ KiCad design for PCB v5 is shown below.
 
 and real version:
 
-<img width="1920" height="2426" alt="ZX81-AllROMs_photo" src="https://github.com/user-attachments/assets/2011e648-2ecb-4793-8212-2c3bd5161ff9" />
+
+<img width="870" height="1099" alt="ZX81-AllROMs_photo" src="https://github.com/user-attachments/assets/2a425ff5-aa14-4ea2-8d04-dfa92337aefe" />
+
 
 
 You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to fit different ICs. Board is mounted vertically, solder side to user.
