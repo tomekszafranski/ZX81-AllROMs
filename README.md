@@ -1,7 +1,5 @@
 # ZX81-AllROMs
 
-## REPOSITORY IS STILL UNDER CONSTRUCTION !!
-
 ## Why?
 Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex 1000 in US), which had really limited capabilities (1KB/2KB of RAM, no colour, no sound and poor flat keyboard) but with 1.5 million units sold, has its place in computer history as well. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
 
@@ -78,7 +76,14 @@ Unfortunately, this is theory. I reality, making WRX work is much more difficult
 
 KiCad design for PCB v5 is shown below.
 
+
 <img width="842" height="1070" alt="ZX81AllROMs_board" src="https://github.com/user-attachments/assets/740d6dc1-3b27-4249-adbe-8dfa571ee7a7" />
+
+
+and real version:
+
+<img width="1920" height="2426" alt="ZX81-AllROMs_photo" src="https://github.com/user-attachments/assets/2011e648-2ecb-4793-8212-2c3bd5161ff9" />
+
 
 You should use sockets at least for EPROM (change for another one) and GAL (reprogramming). For EPROM you may actually use goldpin precision sockets to be able to fit different ICs. Board is mounted vertically, solder side to user.
 
