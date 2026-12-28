@@ -77,13 +77,17 @@ Unfortunately, this is theory. I reality, making WRX work is much more difficult
 KiCad design for PCB v5 is shown below.
 
 
+
 <img width="842" height="1070" alt="ZX81AllROMs_board" src="https://github.com/user-attachments/assets/740d6dc1-3b27-4249-adbe-8dfa571ee7a7" />
+
 
 
 and real version:
 
 
+
 <img width="870" height="1099" alt="ZX81-AllROMs_photo" src="https://github.com/user-attachments/assets/2a425ff5-aa14-4ea2-8d04-dfa92337aefe" />
+
 
 
 
