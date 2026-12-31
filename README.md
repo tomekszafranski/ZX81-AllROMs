@@ -15,9 +15,9 @@ Generally speaking, to build such a dream device, couple of things have to be de
 * Choose EPROM chip to store programs. Chip should be in DIP package so that, not only it's period correct but can be easily reprogrammed by user. Chosen memory should be big enough to store whole collection of games - 100 would make sense to me.
 * As ZX81 address space is very small, we need a mechanism to access that "huge" EPROM within tiny address space.
 * We will have many programs, so a menu system is needed to choose required one. It would be nice if menu show up automatically after powering up. We also need to store its code somewhere.
-* After selecting a program, it should be copied to RAM and started automatically. Loading programs should be quick - 1-2 seconds would be OK
-* If EEPROM structure is not simple, we need a kind of automation for user because it is assumed that user builds his/her own program compilation.
-* There should be 16KB (or more) of RAM on board.
+* After selecting a program, it should be copied to RAM and started automatically. Loading programs should be quick - 1-2 seconds would be OK for me.
+* It is assumed that user builds his/her own program compilation so we need a kind of automation to make it simple.
+* There should be 16KB (or more) of RAM onboard.
 * And finally, as Steve Wozniak liked it - as few chips as possible :-) 
 
 ### Storing programs
