@@ -103,13 +103,13 @@ Before you can use it, you have to program your EPROM and GAL. For EPROM - first
 
 ## 3. Usage
 
-### Menu
+### Selecting program
 
 After automated start (it takes about 2 seconds to test 16KB of memory), menu screen is displayed. Navigation using keys listed at the bottom.
 
 <img width="1920" height="1377" alt="screen2" src="https://github.com/user-attachments/assets/95225902-d552-4d26-95b7-cf1be453e603" />
 
-### EPROM Builder tool
+### Preparing EPROM content
 
 **It is possible and absolutely recommended to prepare own compilations of favourite program/games**. All you need is set of *.p files and a EPROM programmer. Preparing EPROM content requires merging code, dynamically built program directory and all programs into one file. There is a python script to automate whole process (you need [Python](https://www.python.org/downloads/) installed).
 
