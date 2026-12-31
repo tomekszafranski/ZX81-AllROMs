@@ -16,7 +16,7 @@ Generally speaking, to build such a dream device, couple of things have to be de
 * As ZX81 address space is very small, we need a mechanism to access that "huge" EPROM within tiny address space.
 * We will have many programs, so a menu system is needed to choose required one. It would be nice if menu show up automatically after powering up. We also need to store its code somewhere.
 * After selecting a program, it should be copied to RAM and started automatically. Loading programs should be quick - 1-2 seconds would be OK for me.
-* It is assumed that user builds his/her own program compilation so we need a kind of automation to make it simple.
+* It is assumed that user builds his/her own program compilation so we might need a kind of automation to make it simple.
 * There should be 16KB (or more) of RAM onboard.
 * And finally, as Steve Wozniak liked it - as few chips as possible :-) 
 
