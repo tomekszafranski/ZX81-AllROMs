@@ -142,9 +142,9 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 * Menu program will not run if less then 16KB RAM is detected.
 
-* PCB v4 is designed for 16KB RAM and PCB v5 is designed for 32KB RAM, but even without RAM they are not compatibile becasue GAL outputs are changed
-
 * If you have problems running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line should it be started from or which features (32KB RAM, WRX) are required.
+
+* PCB v4 is designed for 16KB RAM and PCB v5 is designed for 32KB RAM, but even without RAM they are not compatibile becasue changed assignment of GAL's outputs.
 
 * Z80 code was compiled using fast [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
 
