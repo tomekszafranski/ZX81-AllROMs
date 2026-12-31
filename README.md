@@ -154,7 +154,7 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 * 32KB RAM WRX is based on [zx81-external-ram](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project by Thomas Heckmann. Great work!
 
-* Will Rigter's AUTOBASIC code was a benchmark for autorun feature, also he is a man behind WRX. See [full list of articles](https://www.timexsinclair.com/indiv/wilf-rigter/index.html) and his [website](https://quix.us/timex/rigter/).
+* Will Rigter's AUTOBASIC code was a benchmark for autorun feature, also he is a man behind WRX. See [full list of articles](https://www.timexsinclair.com/indiv/wilf-rigter/index.html).
 
 Have fun!
 
