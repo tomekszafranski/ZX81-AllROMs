@@ -152,7 +152,7 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 ## 5. Credits
 
-* Design of user interface inspired by similar solution by Miroslav Cina, who has also performed extensive tests. Thank you!
+* Design of user interface was inspired by similar solution by Miroslav Cina, who has also performed extensive tests. Thank you!
 
 * 32KB RAM WRX is based on [zx81-external-ram](https://github.com/zxinfo-diy-electronics/zx81-external-ram) project by Thomas Heckmann. Great work!
 
