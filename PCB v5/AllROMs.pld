@@ -1,4 +1,4 @@
-Name     AllROMs; /* supports 32K+WRX and NEW command */
+Name     ALLROMS; /* 32KB, supports WRX and NEW command */
 PartNo   00;
 Date     2026-12;
 Revision 5;
@@ -36,19 +36,19 @@ PIN 20 = !ROMZX_CS;
 PIN 19 = !RAM_CS; 
 PIN 18 = RAM_A14; 
 
-/* ********************************* LOGIC ********************************* */
+/* ******************************** LOGIC ********************************** */
 
-/* BANK register is 574 IC that keeps number of selected bank                */
-/* It is loaded from data bus when IO write to port 7Fh is detected          */
+/* BANK register is 74xx574 that keeps number of selected bank.              */
+/* It is loaded from data bus when I/O write to port 7Fh is detected         */
 /* (according to ZX style, devices are selected by setting chosen            */
 /* address bit to 0 leaving others at 1 - in this case it's bit 7)           */
 
 BANK_LOAD = !A7 & IORQ & WR;
 
-/* for 16KB RAM:                                                             */
-/*   RAM_CS = A14 & MREQ;  (!RD is connected to !OE)                         */
+/* for 16KB RAM it was:                                                      */
+/*   RAM_CS = A14 & MREQ; (!RD connected to !OE)                             */
 /* for 32KB RAM:                                                             */
-/*   !OE = !RD # !RFSH (implemented with diodes)                             */
+/*   !OE = !RD # !RFSH (implemented externally with diodes)                  */
 /*   RAM_A14 set as below means 48-64K is mirror of 16-32K                   */     
 /*   which differs from std (A15 & !M1) where 48-64K mirrors 32-64K          */                         
 
@@ -59,8 +59,8 @@ RAM_A14 = !A14 & A15 & !M1;
 /* - lower 4KB = 03C0-03CFh (16) or 0400h-040Fh (16) or 2200h-27FFh (1.5KB)  */
 /* - upper 4KB (BANK_OE) = 3000h-3FFFh (4KB)                                 */
 /* - not decoded nor used: 2000h-21FFh (0.5KB) and 2800h-2FFF (2KB)          */
-/* BANK_OE - when active, outputs selected bank number, when not active      */
-/*   (is tri-state), its outputs are pulled-down (act as if bank 0)          */
+/* BANK_OE - when active, outputs bank number, when not active               */
+/*   (is tri-state) its outputs are pulled-down (act as if bank 0)           */
 
 BANK_OE = !A15 & !A14 & A13 & A12 & MREQ;
 ROM_CS = BANK_OE # 
@@ -71,3 +71,4 @@ ROM_CS = BANK_OE #
 /* ZX81 ROM is disabled if this ROM or RAM is enabled                        */
  
 ROMZX_CS = !(ROM_CS # RAM_CS);
+
