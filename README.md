@@ -1,4 +1,4 @@
-# ZX81-AllROMs
+z# ZX81-AllROMs
 
 ## Why?
 Let's assume, you are Sinclair's retro computers fan. As such, you probably have on your shelf, not only glorious [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) but also its predecessor [ZX81](https://www.timexsinclair.com/computers/sinclair-zx81/index.html) (Timex Sinclair 1000 or [TS 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/index.html) in US), which had really limited capabilities (1KB/2KB of RAM, no colour, no sound and poor membrane keyboard) but with 1.5 million units sold, has its place in computer history as well. As you hopefully keep it in working condition, it would be nice, from time to time, to run a program or play a game. 
@@ -12,8 +12,8 @@ _Note: I admit I had challenges with this project that I could not resolve for s
 ## 1. Design
 
 Generally speaking, to build such a dream device, couple of things have to be designed/problems have to be solved: 
-* Choose EPROM chip to store programs. Chip should be in DIP package so that, not only it's period correct but can be easily reprogrammed by user. Memory should be big enough to store whole collection of games - 100 would make sense to me.
-* We need a mechanism to access that "huge" EPROM capacity within ZX81 tiny address space.
+* Choose EPROM chip to store programs. Chip should be in DIP package so that, not only it's period correct but can be easily reprogrammed by user. EPROM size should be big enough to store whole collection of games - 100 would make sense to me.
+* We need a mechanism to access that "huge" EPROM within ZX81 tiny address space.
 * We will have many programs, so a menu system is needed to choose required one. It would be nice if menu show up automatically after powering up. We also need to store its code somewhere.
 * After selecting a program, it should be copied to RAM and started automatically. Loading programs should be quick - 1-2 seconds would be OK for me.
 * It is assumed that user builds his/her own program compilation so we might need a kind of automation to make it simpler.
