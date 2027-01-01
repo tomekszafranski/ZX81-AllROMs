@@ -146,7 +146,7 @@ Asterisk after program's size indicates that autostart lines has been set for it
 
 * If you have problems running required program, try it in emulator first (e.g. [EightyOne](https://sourceforge.net/projects/eightyone-sinclair-emulator/)). There you can check if it runs at all, if it autostarts, which line should it be started from or which features (32KB RAM, WRX) are required.
 
-* PCB v4 is designed for 16KB RAM and PCB v5 is designed for 32KB RAM, but even without RAM they are not compatibile becasue changed assignment of GAL's outputs.
+* PCB v4 is designed for 16KB RAM and PCB v5 is designed for 32KB RAM, but even without RAM they are not compatible because assignment of GAL's outputs is changed.
 
 * Z80 code was compiled using fast [RASM Assembler](https://github.com/EdouardBERGE/rasm) - download it [here](https://github.com/EdouardBERGE/rasm/releases)
 
